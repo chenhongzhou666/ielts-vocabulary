@@ -1,0 +1,13 @@
+# Binary and large files
+*.zip
+*.pdf
+*.docx
+*.xlsx
+*.png
+*.jpg
+*.mp3
+*.mp4
+
+# Directories
+雅思1/
+雅思2/

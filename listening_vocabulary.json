@@ -1,0 +1,8522 @@
+[
+  {
+    "word": "abroad",
+    "chinese": "海外",
+    "num": 1
+  },
+  {
+    "word": "adults",
+    "chinese": "成人复数",
+    "num": 2
+  },
+  {
+    "word": "accidents",
+    "chinese": "事故复数",
+    "num": 3
+  },
+  {
+    "word": "account",
+    "chinese": "账户",
+    "num": 4
+  },
+  {
+    "word": "accountant",
+    "chinese": "会计师",
+    "num": 5
+  },
+  {
+    "word": "accurate",
+    "chinese": "精准",
+    "num": 6
+  },
+  {
+    "word": "achievement",
+    "chinese": "完成",
+    "num": 7
+  },
+  {
+    "word": "action",
+    "chinese": "动作",
+    "num": 8
+  },
+  {
+    "word": "action movie",
+    "chinese": "动作电影",
+    "num": 9
+  },
+  {
+    "word": "active",
+    "chinese": "活跃",
+    "num": 10
+  },
+  {
+    "word": "actor",
+    "chinese": "演员",
+    "num": 11
+  },
+  {
+    "word": "admission",
+    "chinese": "许可",
+    "num": 12
+  },
+  {
+    "word": "administration officer",
+    "chinese": "行政官员",
+    "num": 13
+  },
+  {
+    "word": "advance",
+    "chinese": "高级",
+    "num": 14
+  },
+  {
+    "word": "adventure",
+    "chinese": "冒险",
+    "num": 15
+  },
+  {
+    "word": "advertising",
+    "chinese": "广告",
+    "num": 16
+  },
+  {
+    "word": "advertisement",
+    "chinese": "广告",
+    "num": 17
+  },
+  {
+    "word": "age",
+    "chinese": "年龄",
+    "num": 18
+  },
+  {
+    "word": "aging",
+    "chinese": "老龄化",
+    "num": 19
+  },
+  {
+    "word": "agent",
+    "chinese": "中介",
+    "num": 20
+  },
+  {
+    "word": "agricultural",
+    "chinese": "农业的",
+    "num": 21
+  },
+  {
+    "word": "alarm",
+    "chinese": "警报",
+    "num": 22
+  },
+  {
+    "word": "alter",
+    "chinese": "改变",
+    "num": 23
+  },
+  {
+    "word": "air",
+    "chinese": "空气",
+    "num": 24
+  },
+  {
+    "word": "air-condition",
+    "chinese": "空调",
+    "num": 25
+  },
+  {
+    "word": "airline",
+    "chinese": "航线",
+    "num": 26
+  },
+  {
+    "word": "airport",
+    "chinese": "机场",
+    "num": 27
+  },
+  {
+    "word": "ambition",
+    "chinese": "抱负",
+    "num": 28
+  },
+  {
+    "word": "analysis",
+    "chinese": "分析",
+    "num": 29
+  },
+  {
+    "word": "animal",
+    "chinese": "动物",
+    "num": 30
+  },
+  {
+    "word": "annual fee",
+    "chinese": "年费",
+    "num": 31
+  },
+  {
+    "word": "answering the phone",
+    "chinese": "接电话",
+    "num": 32
+  },
+  {
+    "word": "april",
+    "chinese": "四月",
+    "num": 33
+  },
+  {
+    "word": "apron",
+    "chinese": "围裙",
+    "num": 34
+  },
+  {
+    "word": "approach",
+    "chinese": "接近方法",
+    "num": 35
+  },
+  {
+    "word": "art",
+    "chinese": "艺术",
+    "num": 36
+  },
+  {
+    "word": "artists",
+    "chinese": "艺术家复数",
+    "num": 37
+  },
+  {
+    "word": "asia",
+    "chinese": "亚洲",
+    "num": 38
+  },
+  {
+    "word": "aspiration",
+    "chinese": "渴望",
+    "num": 39
+  },
+  {
+    "word": "assessed",
+    "chinese": "评估",
+    "num": 40
+  },
+  {
+    "word": "assignment",
+    "chinese": "作业",
+    "num": 41
+  },
+  {
+    "word": "ask questions",
+    "chinese": "提问",
+    "num": 42
+  },
+  {
+    "word": "atoms",
+    "chinese": "原子复数",
+    "num": 43
+  },
+  {
+    "word": "attachment",
+    "chinese": "附件",
+    "num": 44
+  },
+  {
+    "word": "attack humans",
+    "chinese": "攻击人类",
+    "num": 45
+  },
+  {
+    "word": "attitude",
+    "chinese": "态度",
+    "num": 46
+  },
+  {
+    "word": "august",
+    "chinese": "八月",
+    "num": 47
+  },
+  {
+    "word": "aunt",
+    "chinese": "阿姨",
+    "num": 48
+  },
+  {
+    "word": "automatic",
+    "chinese": "自动",
+    "num": 49
+  },
+  {
+    "word": "autumn",
+    "chinese": "秋天",
+    "num": 50
+  },
+  {
+    "word": "automobiles",
+    "chinese": "汽车复数",
+    "num": 51
+  },
+  {
+    "word": "avenue",
+    "chinese": "大街",
+    "num": 52
+  },
+  {
+    "word": "baby ies be",
+    "chinese": "婴儿",
+    "num": 53
+  },
+  {
+    "word": "back",
+    "chinese": "背部",
+    "num": 54
+  },
+  {
+    "word": "back problem",
+    "chinese": "背部问题",
+    "num": 55
+  },
+  {
+    "word": "back door",
+    "chinese": "后门",
+    "num": 56
+  },
+  {
+    "word": "bargain",
+    "chinese": "交易便宜货",
+    "num": 57
+  },
+  {
+    "word": "bags",
+    "chinese": "包",
+    "num": 58
+  },
+  {
+    "word": "balance",
+    "chinese": "平衡",
+    "num": 59
+  },
+  {
+    "word": "balcony",
+    "chinese": "阳台",
+    "num": 60
+  },
+  {
+    "word": "ban",
+    "chinese": "禁令",
+    "num": 61
+  },
+  {
+    "word": "band",
+    "chinese": "乐队",
+    "num": 62
+  },
+  {
+    "word": "bank",
+    "chinese": "银行",
+    "num": 63
+  },
+  {
+    "word": "bank statement",
+    "chinese": "对账单",
+    "num": 64
+  },
+  {
+    "word": "bananas",
+    "chinese": "香蕉复数",
+    "num": 65
+  },
+  {
+    "word": "banana ride",
+    "chinese": "香蕉船",
+    "num": 66
+  },
+  {
+    "word": "barber shop",
+    "chinese": "理发店",
+    "num": 67
+  },
+  {
+    "word": "baseball coach",
+    "chinese": "棒球教练",
+    "num": 68
+  },
+  {
+    "word": "basement be",
+    "chinese": "地下室",
+    "num": 69
+  },
+  {
+    "word": "bathroom",
+    "chinese": "浴室",
+    "num": 70
+  },
+  {
+    "word": "battery",
+    "chinese": "电池",
+    "num": 71
+  },
+  {
+    "word": "beach bi",
+    "chinese": "海滩",
+    "num": 72
+  },
+  {
+    "word": "benefits ben",
+    "chinese": "利益",
+    "num": 73
+  },
+  {
+    "word": "beer",
+    "chinese": "啤酒",
+    "num": 74
+  },
+  {
+    "word": "bedroom bedru",
+    "chinese": "卧室",
+    "num": 75
+  },
+  {
+    "word": "bedsit bed",
+    "chinese": "起居室",
+    "num": 76
+  },
+  {
+    "word": "beginners",
+    "chinese": "初学者",
+    "num": 77
+  },
+  {
+    "word": "blood",
+    "chinese": "血",
+    "num": 78
+  },
+  {
+    "word": "blind bla",
+    "chinese": "瞎",
+    "num": 79
+  },
+  {
+    "word": "blue",
+    "chinese": "蓝色",
+    "num": 80
+  },
+  {
+    "word": "blueberries",
+    "chinese": "蓝莓",
+    "num": 81
+  },
+  {
+    "word": "blue card",
+    "chinese": "蓝卡",
+    "num": 82
+  },
+  {
+    "word": "bill",
+    "chinese": "账单",
+    "num": 83
+  },
+  {
+    "word": "birds",
+    "chinese": "鸟复数",
+    "num": 84
+  },
+  {
+    "word": "bird park",
+    "chinese": "鸟类公园",
+    "num": 85
+  },
+  {
+    "word": "birth",
+    "chinese": "出生",
+    "num": 86
+  },
+  {
+    "word": "bicycle ba",
+    "chinese": "自行车",
+    "num": 87
+  },
+  {
+    "word": "birthday party",
+    "chinese": "生日聚会",
+    "num": 88
+  },
+  {
+    "word": "bike ba",
+    "chinese": "自行车",
+    "num": 89
+  },
+  {
+    "word": "biology ba",
+    "chinese": "生物学",
+    "num": 90
+  },
+  {
+    "word": "biology lesson",
+    "chinese": "生物课",
+    "num": 91
+  },
+  {
+    "word": "biological ba",
+    "chinese": "生物学的",
+    "num": 92
+  },
+  {
+    "word": "biological control",
+    "chinese": "生物防治",
+    "num": 93
+  },
+  {
+    "word": "bitterness",
+    "chinese": "痛苦",
+    "num": 94
+  },
+  {
+    "word": "brakes bre",
+    "chinese": "刹车复数",
+    "num": 95
+  },
+  {
+    "word": "branch",
+    "chinese": "分支",
+    "num": 96
+  },
+  {
+    "word": "break bre",
+    "chinese": "休息",
+    "num": 97
+  },
+  {
+    "word": "breakfast brekf",
+    "chinese": "早餐",
+    "num": 98
+  },
+  {
+    "word": "breathing bri",
+    "chinese": "呼吸",
+    "num": 99
+  },
+  {
+    "word": "breed bri",
+    "chinese": "繁殖",
+    "num": 100
+  },
+  {
+    "word": "bricks",
+    "chinese": "砖头复数",
+    "num": 101
+  },
+  {
+    "word": "bridge",
+    "chinese": "桥",
+    "num": 102
+  },
+  {
+    "word": "ritish",
+    "chinese": "英国",
+    "num": 103
+  },
+  {
+    "word": "brother-in-law",
+    "chinese": "兄弟",
+    "num": 104
+  },
+  {
+    "word": "building",
+    "chinese": "建筑物",
+    "num": 105
+  },
+  {
+    "word": "built",
+    "chinese": "建造",
+    "num": 106
+  },
+  {
+    "word": "bus",
+    "chinese": "公交车",
+    "num": 107
+  },
+  {
+    "word": "bushes",
+    "chinese": "灌木丛复数",
+    "num": 108
+  },
+  {
+    "word": "business",
+    "chinese": "生意",
+    "num": 109
+  },
+  {
+    "word": "business management",
+    "chinese": "工商管理",
+    "num": 110
+  },
+  {
+    "word": "business plan",
+    "chinese": "商业计划",
+    "num": 111
+  },
+  {
+    "word": "business cards",
+    "chinese": "名片",
+    "num": 112
+  },
+  {
+    "word": "butterfly",
+    "chinese": "蝴蝶",
+    "num": 113
+  },
+  {
+    "word": "boards",
+    "chinese": "板子复数",
+    "num": 114
+  },
+  {
+    "word": "boats",
+    "chinese": "船复数",
+    "num": 115
+  },
+  {
+    "word": "body shape",
+    "chinese": "体型",
+    "num": 116
+  },
+  {
+    "word": "bones bon",
+    "chinese": "骨头复数",
+    "num": 117
+  },
+  {
+    "word": "bonus",
+    "chinese": "奖金",
+    "num": 118
+  },
+  {
+    "word": "boiler",
+    "chinese": "锅炉",
+    "num": 119
+  },
+  {
+    "word": "bookshop",
+    "chinese": "书店",
+    "num": 120
+  },
+  {
+    "word": "booking form",
+    "chinese": "预订单",
+    "num": 121
+  },
+  {
+    "word": "boots bu",
+    "chinese": "靴子复数",
+    "num": 122
+  },
+  {
+    "word": "booths",
+    "chinese": "小摊复数",
+    "num": 123
+  },
+  {
+    "word": "bottle tops",
+    "chinese": "瓶盖复数",
+    "num": 124
+  },
+  {
+    "word": "box",
+    "chinese": "盒子",
+    "num": 125
+  },
+  {
+    "word": "cable ke",
+    "chinese": "缆线",
+    "num": 126
+  },
+  {
+    "word": "cable car",
+    "chinese": "缆车",
+    "num": 127
+  },
+  {
+    "word": "cabin",
+    "chinese": "小屋",
+    "num": 128
+  },
+  {
+    "word": "cabin keys",
+    "chinese": "客舱钥匙",
+    "num": 129
+  },
+  {
+    "word": "caf",
+    "chinese": "咖啡",
+    "num": 130
+  },
+  {
+    "word": "call",
+    "chinese": "叫",
+    "num": 131
+  },
+  {
+    "word": "camera",
+    "chinese": "相机",
+    "num": 132
+  },
+  {
+    "word": "camel",
+    "chinese": "骆驼",
+    "num": 133
+  },
+  {
+    "word": "camp",
+    "chinese": "露营",
+    "num": 134
+  },
+  {
+    "word": "campsite",
+    "chinese": "营地",
+    "num": 135
+  },
+  {
+    "word": "campus",
+    "chinese": "校园",
+    "num": 136
+  },
+  {
+    "word": "canal",
+    "chinese": "运河",
+    "num": 137
+  },
+  {
+    "word": "candle",
+    "chinese": "蜡烛",
+    "num": 138
+  },
+  {
+    "word": "calendar",
+    "chinese": "日历",
+    "num": 139
+  },
+  {
+    "word": "cap",
+    "chinese": "帽子",
+    "num": 140
+  },
+  {
+    "word": "car park",
+    "chinese": "停车场",
+    "num": 141
+  },
+  {
+    "word": "carbon",
+    "chinese": "碳",
+    "num": 142
+  },
+  {
+    "word": "carbon dioxide",
+    "chinese": "二氧化碳",
+    "num": 143
+  },
+  {
+    "word": "career office",
+    "chinese": "就业办公室",
+    "num": 144
+  },
+  {
+    "word": "cards",
+    "chinese": "卡片",
+    "num": 145
+  },
+  {
+    "word": "carnival",
+    "chinese": "狂欢",
+    "num": 146
+  },
+  {
+    "word": "carpet",
+    "chinese": "地毯",
+    "num": 147
+  },
+  {
+    "word": "carpenter",
+    "chinese": "木匠",
+    "num": 148
+  },
+  {
+    "word": "cash",
+    "chinese": "现金",
+    "num": 149
+  },
+  {
+    "word": "cashier",
+    "chinese": "收银员",
+    "num": 150
+  },
+  {
+    "word": "casual",
+    "chinese": "临时",
+    "num": 151
+  },
+  {
+    "word": "castle",
+    "chinese": "城堡",
+    "num": 152
+  },
+  {
+    "word": "catalogues",
+    "chinese": "目录复数",
+    "num": 153
+  },
+  {
+    "word": "catering ke",
+    "chinese": "餐饮",
+    "num": 154
+  },
+  {
+    "word": "cattle",
+    "chinese": "牛",
+    "num": 155
+  },
+  {
+    "word": "cave ke",
+    "chinese": "洞",
+    "num": 156
+  },
+  {
+    "word": "centimeter sent",
+    "chinese": "厘米",
+    "num": 157
+  },
+  {
+    "word": "central sentr",
+    "chinese": "中心",
+    "num": 158
+  },
+  {
+    "word": "central station",
+    "chinese": "中央车站",
+    "num": 159
+  },
+  {
+    "word": "central australia",
+    "chinese": "澳洲中部",
+    "num": 160
+  },
+  {
+    "word": "certificate",
+    "chinese": "认证",
+    "num": 161
+  },
+  {
+    "word": "change",
+    "chinese": "改变",
+    "num": 162
+  },
+  {
+    "word": "changing room",
+    "chinese": "更衣室",
+    "num": 163
+  },
+  {
+    "word": "character",
+    "chinese": "性格",
+    "num": 164
+  },
+  {
+    "word": "charity worker",
+    "chinese": "慈善工作者",
+    "num": 165
+  },
+  {
+    "word": "cheap",
+    "chinese": "便宜",
+    "num": 166
+  },
+  {
+    "word": "checklist",
+    "chinese": "清单",
+    "num": 167
+  },
+  {
+    "word": "cheese",
+    "chinese": "芝士",
+    "num": 168
+  },
+  {
+    "word": "chess",
+    "chinese": "国际象棋",
+    "num": 169
+  },
+  {
+    "word": "cheque",
+    "chinese": "支票",
+    "num": 170
+  },
+  {
+    "word": "chemical kem",
+    "chinese": "化学的",
+    "num": 171
+  },
+  {
+    "word": "china stone",
+    "chinese": "瓷石",
+    "num": 172
+  },
+  {
+    "word": "children",
+    "chinese": "儿童",
+    "num": 173
+  },
+  {
+    "word": "chocolate",
+    "chinese": "巧克力",
+    "num": 174
+  },
+  {
+    "word": "classical",
+    "chinese": "古典",
+    "num": 175
+  },
+  {
+    "word": "classical music",
+    "chinese": "古典音乐",
+    "num": 176
+  },
+  {
+    "word": "classroom",
+    "chinese": "教室",
+    "num": 177
+  },
+  {
+    "word": "clay kle",
+    "chinese": "黏土",
+    "num": 178
+  },
+  {
+    "word": "clear voice",
+    "chinese": "嗓音清晰",
+    "num": 179
+  },
+  {
+    "word": "closed",
+    "chinese": "关闭的",
+    "num": 180
+  },
+  {
+    "word": "cleaner kli",
+    "chinese": "清洁工",
+    "num": 181
+  },
+  {
+    "word": "cliffs",
+    "chinese": "悬崖复数",
+    "num": 182
+  },
+  {
+    "word": "climate kla",
+    "chinese": "气候",
+    "num": 183
+  },
+  {
+    "word": "climbing kla",
+    "chinese": "攀爬",
+    "num": 184
+  },
+  {
+    "word": "clubhouse",
+    "chinese": "俱乐部",
+    "num": 185
+  },
+  {
+    "word": "cigar",
+    "chinese": "雪茄",
+    "num": 186
+  },
+  {
+    "word": "cinema",
+    "chinese": "电影院",
+    "num": 187
+  },
+  {
+    "word": "circles",
+    "chinese": "圆圈复数",
+    "num": 188
+  },
+  {
+    "word": "city council ka",
+    "chinese": "市政厅",
+    "num": 189
+  },
+  {
+    "word": "citizen",
+    "chinese": "市民",
+    "num": 190
+  },
+  {
+    "word": "creativity kri",
+    "chinese": "创造力",
+    "num": 191
+  },
+  {
+    "word": "creation kri",
+    "chinese": "创造力",
+    "num": 192
+  },
+  {
+    "word": "creature kri",
+    "chinese": "生物",
+    "num": 193
+  },
+  {
+    "word": "credit kred",
+    "chinese": "信用",
+    "num": 194
+  },
+  {
+    "word": "credit card",
+    "chinese": "信用卡",
+    "num": 195
+  },
+  {
+    "word": "credit rating",
+    "chinese": "信用评级",
+    "num": 196
+  },
+  {
+    "word": "crime kra",
+    "chinese": "犯罪",
+    "num": 197
+  },
+  {
+    "word": "crisis kra",
+    "chinese": "危机",
+    "num": 198
+  },
+  {
+    "word": "crowded kra",
+    "chinese": "拥挤的",
+    "num": 199
+  },
+  {
+    "word": "crown kra",
+    "chinese": "皇冠",
+    "num": 200
+  },
+  {
+    "word": "coaches",
+    "chinese": "教练复数",
+    "num": 201
+  },
+  {
+    "word": "coal",
+    "chinese": "煤",
+    "num": 202
+  },
+  {
+    "word": "code",
+    "chinese": "代码",
+    "num": 203
+  },
+  {
+    "word": "coffee",
+    "chinese": "咖啡",
+    "num": 204
+  },
+  {
+    "word": "coast",
+    "chinese": "海岸",
+    "num": 205
+  },
+  {
+    "word": "collect money",
+    "chinese": "收钱",
+    "num": 206
+  },
+  {
+    "word": "colour",
+    "chinese": "颜色",
+    "num": 207
+  },
+  {
+    "word": "colds",
+    "chinese": "感冒",
+    "num": 208
+  },
+  {
+    "word": "coins",
+    "chinese": "硬币复数",
+    "num": 209
+  },
+  {
+    "word": "combination",
+    "chinese": "联合",
+    "num": 210
+  },
+  {
+    "word": "comfortable",
+    "chinese": "舒适的",
+    "num": 211
+  },
+  {
+    "word": "comparison",
+    "chinese": "比较",
+    "num": 212
+  },
+  {
+    "word": "competition",
+    "chinese": "竞赛",
+    "num": 213
+  },
+  {
+    "word": "complete",
+    "chinese": "完全的",
+    "num": 214
+  },
+  {
+    "word": "complex",
+    "chinese": "复杂",
+    "num": 215
+  },
+  {
+    "word": "computer center",
+    "chinese": "计算机中心",
+    "num": 216
+  },
+  {
+    "word": "communication",
+    "chinese": "通信",
+    "num": 217
+  },
+  {
+    "word": "common",
+    "chinese": "常见的",
+    "num": 218
+  },
+  {
+    "word": "comment card",
+    "chinese": "意见卡",
+    "num": 219
+  },
+  {
+    "word": "composer",
+    "chinese": "作曲家",
+    "num": 220
+  },
+  {
+    "word": "concentrated",
+    "chinese": "集中的",
+    "num": 221
+  },
+  {
+    "word": "concentration",
+    "chinese": "注意力",
+    "num": 222
+  },
+  {
+    "word": "concert",
+    "chinese": "音乐会",
+    "num": 223
+  },
+  {
+    "word": "concrete",
+    "chinese": "混凝土",
+    "num": 224
+  },
+  {
+    "word": "conference",
+    "chinese": "会议",
+    "num": 225
+  },
+  {
+    "word": "conference hall",
+    "chinese": "会议厅",
+    "num": 226
+  },
+  {
+    "word": "conference pack",
+    "chinese": "会议指南",
+    "num": 227
+  },
+  {
+    "word": "confidence",
+    "chinese": "信心",
+    "num": 228
+  },
+  {
+    "word": "conservation",
+    "chinese": "保护",
+    "num": 229
+  },
+  {
+    "word": "consistent",
+    "chinese": "一致的",
+    "num": 230
+  },
+  {
+    "word": "consultant",
+    "chinese": "顾问",
+    "num": 231
+  },
+  {
+    "word": "consumption",
+    "chinese": "消费",
+    "num": 232
+  },
+  {
+    "word": "contact details",
+    "chinese": "联系方式",
+    "num": 233
+  },
+  {
+    "word": "containers",
+    "chinese": "容器复数",
+    "num": 234
+  },
+  {
+    "word": "control",
+    "chinese": "控制",
+    "num": 235
+  },
+  {
+    "word": "context",
+    "chinese": "语境",
+    "num": 236
+  },
+  {
+    "word": "conversation",
+    "chinese": "谈话",
+    "num": 237
+  },
+  {
+    "word": "cooling down",
+    "chinese": "冷却",
+    "num": 238
+  },
+  {
+    "word": "cooker",
+    "chinese": "厨师",
+    "num": 239
+  },
+  {
+    "word": "cooking",
+    "chinese": "做饭",
+    "num": 240
+  },
+  {
+    "word": "cooperate",
+    "chinese": "合作",
+    "num": 241
+  },
+  {
+    "word": "corn",
+    "chinese": "玉米",
+    "num": 242
+  },
+  {
+    "word": "correction",
+    "chinese": "修正",
+    "num": 243
+  },
+  {
+    "word": "cost-effective",
+    "chinese": "划算",
+    "num": 244
+  },
+  {
+    "word": "council ka",
+    "chinese": "市政厅",
+    "num": 245
+  },
+  {
+    "word": "count ka",
+    "chinese": "计数",
+    "num": 246
+  },
+  {
+    "word": "course outline",
+    "chinese": "课程大纲",
+    "num": 247
+  },
+  {
+    "word": "copies",
+    "chinese": "份",
+    "num": 248
+  },
+  {
+    "word": "couple",
+    "chinese": "一对",
+    "num": 249
+  },
+  {
+    "word": "countryside living",
+    "chinese": "乡村生活",
+    "num": 250
+  },
+  {
+    "word": "culture",
+    "chinese": "文化",
+    "num": 251
+  },
+  {
+    "word": "curtains",
+    "chinese": "窗帘复数",
+    "num": 252
+  },
+  {
+    "word": "customers",
+    "chinese": "顾客复数",
+    "num": 253
+  },
+  {
+    "word": "current",
+    "chinese": "现在的",
+    "num": 254
+  },
+  {
+    "word": "curved",
+    "chinese": "弯曲的",
+    "num": 255
+  },
+  {
+    "word": "cycling sa",
+    "chinese": "骑脚踏车",
+    "num": 256
+  },
+  {
+    "word": "damp",
+    "chinese": "潮湿的",
+    "num": 257
+  },
+  {
+    "word": "dancing",
+    "chinese": "舞蹈",
+    "num": 258
+  },
+  {
+    "word": "dance class",
+    "chinese": "舞蹈班",
+    "num": 259
+  },
+  {
+    "word": "danger de",
+    "chinese": "危险",
+    "num": 260
+  },
+  {
+    "word": "dangerous de",
+    "chinese": "危险的",
+    "num": 261
+  },
+  {
+    "word": "in danger",
+    "chinese": "处在危险当中",
+    "num": 262
+  },
+  {
+    "word": "dark",
+    "chinese": "黑暗的",
+    "num": 263
+  },
+  {
+    "word": "dark coloured",
+    "chinese": "暗色的",
+    "num": 264
+  },
+  {
+    "word": "data analysis",
+    "chinese": "数据分析",
+    "num": 265
+  },
+  {
+    "word": "day off",
+    "chinese": "休假",
+    "num": 266
+  },
+  {
+    "word": "daylight de",
+    "chinese": "日光",
+    "num": 267
+  },
+  {
+    "word": "ecember",
+    "chinese": "十二月",
+    "num": 268
+  },
+  {
+    "word": "decline",
+    "chinese": "减少",
+    "num": 269
+  },
+  {
+    "word": "decorations dek",
+    "chinese": "装修复数",
+    "num": 270
+  },
+  {
+    "word": "decrease",
+    "chinese": "减少",
+    "num": 271
+  },
+  {
+    "word": "definition def",
+    "chinese": "定义",
+    "num": 272
+  },
+  {
+    "word": "department store",
+    "chinese": "百货商店",
+    "num": 273
+  },
+  {
+    "word": "deposit",
+    "chinese": "押金",
+    "num": 274
+  },
+  {
+    "word": "depression",
+    "chinese": "沮丧",
+    "num": 275
+  },
+  {
+    "word": "defense",
+    "chinese": "防卫",
+    "num": 276
+  },
+  {
+    "word": "demand",
+    "chinese": "需求",
+    "num": 277
+  },
+  {
+    "word": "democratic dem",
+    "chinese": "民主",
+    "num": 278
+  },
+  {
+    "word": "density dens",
+    "chinese": "密度",
+    "num": 279
+  },
+  {
+    "word": "dentist dent",
+    "chinese": "牙医",
+    "num": 280
+  },
+  {
+    "word": "description",
+    "chinese": "描述",
+    "num": 281
+  },
+  {
+    "word": "desert",
+    "chinese": "沙漠",
+    "num": 282
+  },
+  {
+    "word": "desert location",
+    "chinese": "沙漠区",
+    "num": 283
+  },
+  {
+    "word": "destroy",
+    "chinese": "毁灭",
+    "num": 284
+  },
+  {
+    "word": "developing",
+    "chinese": "发展",
+    "num": 285
+  },
+  {
+    "word": "development",
+    "chinese": "发展",
+    "num": 286
+  },
+  {
+    "word": "diamond da",
+    "chinese": "钻石",
+    "num": 287
+  },
+  {
+    "word": "diary da",
+    "chinese": "日记",
+    "num": 288
+  },
+  {
+    "word": "diet da",
+    "chinese": "日常饮食",
+    "num": 289
+  },
+  {
+    "word": "difficult",
+    "chinese": "困难的",
+    "num": 290
+  },
+  {
+    "word": "different",
+    "chinese": "不同的",
+    "num": 291
+  },
+  {
+    "word": "digital privacy",
+    "chinese": "数字隐私",
+    "num": 292
+  },
+  {
+    "word": "dinner",
+    "chinese": "晚餐",
+    "num": 293
+  },
+  {
+    "word": "director",
+    "chinese": "导演",
+    "num": 294
+  },
+  {
+    "word": "direction",
+    "chinese": "方向",
+    "num": 295
+  },
+  {
+    "word": "dirt",
+    "chinese": "脏",
+    "num": 296
+  },
+  {
+    "word": "disease",
+    "chinese": "疾病",
+    "num": 297
+  },
+  {
+    "word": "dismiss",
+    "chinese": "解雇",
+    "num": 298
+  },
+  {
+    "word": "discount",
+    "chinese": "折扣",
+    "num": 299
+  },
+  {
+    "word": "discussion",
+    "chinese": "讨论",
+    "num": 300
+  },
+  {
+    "word": "disability",
+    "chinese": "残疾",
+    "num": 301
+  },
+  {
+    "word": "disable people",
+    "chinese": "残疾人",
+    "num": 302
+  },
+  {
+    "word": "dish washer",
+    "chinese": "洗碗机",
+    "num": 303
+  },
+  {
+    "word": "distance",
+    "chinese": "距离",
+    "num": 304
+  },
+  {
+    "word": "distortion",
+    "chinese": "扭转",
+    "num": 305
+  },
+  {
+    "word": "diploma",
+    "chinese": "文凭",
+    "num": 306
+  },
+  {
+    "word": "diving da",
+    "chinese": "潜水",
+    "num": 307
+  },
+  {
+    "word": "dra",
+    "chinese": "干",
+    "num": 308
+  },
+  {
+    "word": "drawing",
+    "chinese": "绘画",
+    "num": 309
+  },
+  {
+    "word": "driving dra",
+    "chinese": "开车",
+    "num": 310
+  },
+  {
+    "word": "drinks",
+    "chinese": "饮料复数",
+    "num": 311
+  },
+  {
+    "word": "drinking and snacks",
+    "chinese": "饮料和零食",
+    "num": 312
+  },
+  {
+    "word": "drop off",
+    "chinese": "减少",
+    "num": 313
+  },
+  {
+    "word": "drum",
+    "chinese": "打鼓",
+    "num": 314
+  },
+  {
+    "word": "documents",
+    "chinese": "文件复数",
+    "num": 315
+  },
+  {
+    "word": "documentation",
+    "chinese": "文档",
+    "num": 316
+  },
+  {
+    "word": "domestic",
+    "chinese": "国内的",
+    "num": 317
+  },
+  {
+    "word": "double",
+    "chinese": "双的",
+    "num": 318
+  },
+  {
+    "word": "eating",
+    "chinese": "吃",
+    "num": 319
+  },
+  {
+    "word": "east",
+    "chinese": "东方",
+    "num": 320
+  },
+  {
+    "word": "economy",
+    "chinese": "经济",
+    "num": 321
+  },
+  {
+    "word": "economic",
+    "chinese": "经济的",
+    "num": 322
+  },
+  {
+    "word": "editing",
+    "chinese": "编辑",
+    "num": 323
+  },
+  {
+    "word": "education ed ke",
+    "chinese": "教育",
+    "num": 324
+  },
+  {
+    "word": "education system",
+    "chinese": "教育系统",
+    "num": 325
+  },
+  {
+    "word": "education department",
+    "chinese": "教育部",
+    "num": 326
+  },
+  {
+    "word": "effect",
+    "chinese": "影响",
+    "num": 327
+  },
+  {
+    "word": "efficiency",
+    "chinese": "效率",
+    "num": 328
+  },
+  {
+    "word": "effectively",
+    "chinese": "有效地",
+    "num": 329
+  },
+  {
+    "word": "eggs",
+    "chinese": "鸡蛋复数",
+    "num": 330
+  },
+  {
+    "word": "electronic",
+    "chinese": "电子的",
+    "num": 331
+  },
+  {
+    "word": "electricity",
+    "chinese": "电力",
+    "num": 332
+  },
+  {
+    "word": "elephants el",
+    "chinese": "大象复数",
+    "num": 333
+  },
+  {
+    "word": "email",
+    "chinese": "电邮",
+    "num": 334
+  },
+  {
+    "word": "emergency",
+    "chinese": "紧急情况",
+    "num": 335
+  },
+  {
+    "word": "embassy emb",
+    "chinese": "大使馆",
+    "num": 336
+  },
+  {
+    "word": "employee",
+    "chinese": "员工",
+    "num": 337
+  },
+  {
+    "word": "emotion",
+    "chinese": "情感",
+    "num": 338
+  },
+  {
+    "word": "end end",
+    "chinese": "结果",
+    "num": 339
+  },
+  {
+    "word": "end of term",
+    "chinese": "学期结束",
+    "num": 340
+  },
+  {
+    "word": "engineer end",
+    "chinese": "工程师",
+    "num": 341
+  },
+  {
+    "word": "engineering end",
+    "chinese": "工程",
+    "num": 342
+  },
+  {
+    "word": "entertainment ent",
+    "chinese": "娱乐",
+    "num": 343
+  },
+  {
+    "word": "entry entr",
+    "chinese": "入场",
+    "num": 344
+  },
+  {
+    "word": "environment",
+    "chinese": "环境",
+    "num": 345
+  },
+  {
+    "word": "energy en",
+    "chinese": "能",
+    "num": 346
+  },
+  {
+    "word": "ngland",
+    "chinese": "英格兰",
+    "num": 347
+  },
+  {
+    "word": "entrance entr",
+    "chinese": "入口",
+    "num": 348
+  },
+  {
+    "word": "equipment",
+    "chinese": "工具",
+    "num": 349
+  },
+  {
+    "word": "error message",
+    "chinese": "错误信息",
+    "num": 350
+  },
+  {
+    "word": "erosion",
+    "chinese": "腐蚀",
+    "num": 351
+  },
+  {
+    "word": "escape",
+    "chinese": "逃离",
+    "num": 352
+  },
+  {
+    "word": "essay writing",
+    "chinese": "论文写作",
+    "num": 353
+  },
+  {
+    "word": "eyes",
+    "chinese": "眼睛复数",
+    "num": 354
+  },
+  {
+    "word": "experiment",
+    "chinese": "实验",
+    "num": 355
+  },
+  {
+    "word": "expensive",
+    "chinese": "昂贵的",
+    "num": 356
+  },
+  {
+    "word": "external",
+    "chinese": "外部的",
+    "num": 357
+  },
+  {
+    "word": "uropean",
+    "chinese": "欧洲人",
+    "num": 358
+  },
+  {
+    "word": "evaluate",
+    "chinese": "评价",
+    "num": 359
+  },
+  {
+    "word": "evening",
+    "chinese": "晚上",
+    "num": 360
+  },
+  {
+    "word": "expansion",
+    "chinese": "扩张",
+    "num": 361
+  },
+  {
+    "word": "family life",
+    "chinese": "家庭生活",
+    "num": 362
+  },
+  {
+    "word": "famous author",
+    "chinese": "著名作家",
+    "num": 363
+  },
+  {
+    "word": "factory",
+    "chinese": "工厂",
+    "num": 364
+  },
+  {
+    "word": "farm",
+    "chinese": "农场",
+    "num": 365
+  },
+  {
+    "word": "fashion",
+    "chinese": "时尚",
+    "num": 366
+  },
+  {
+    "word": "fear",
+    "chinese": "恐惧",
+    "num": 367
+  },
+  {
+    "word": "feathers fe",
+    "chinese": "羽毛",
+    "num": 368
+  },
+  {
+    "word": "ebruary febr",
+    "chinese": "二月",
+    "num": 369
+  },
+  {
+    "word": "fee fi",
+    "chinese": "费用",
+    "num": 370
+  },
+  {
+    "word": "feet fi",
+    "chinese": "脚步",
+    "num": 371
+  },
+  {
+    "word": "feedback fi",
+    "chinese": "反馈",
+    "num": 372
+  },
+  {
+    "word": "feed fi",
+    "chinese": "喂食",
+    "num": 373
+  },
+  {
+    "word": "feeding fi",
+    "chinese": "喂食",
+    "num": 374
+  },
+  {
+    "word": "feeding time",
+    "chinese": "喂食时间",
+    "num": 375
+  },
+  {
+    "word": "feed the sharks",
+    "chinese": "喂鲨鱼",
+    "num": 376
+  },
+  {
+    "word": "feeling fi",
+    "chinese": "感觉",
+    "num": 377
+  },
+  {
+    "word": "female fi me",
+    "chinese": "女性",
+    "num": 378
+  },
+  {
+    "word": "fence fens",
+    "chinese": "围墙",
+    "num": 379
+  },
+  {
+    "word": "fertilisers",
+    "chinese": "肥料复数",
+    "num": 380
+  },
+  {
+    "word": "flat",
+    "chinese": "公寓",
+    "num": 381
+  },
+  {
+    "word": "flexible fleks",
+    "chinese": "灵活的",
+    "num": 382
+  },
+  {
+    "word": "flight fla",
+    "chinese": "航班",
+    "num": 383
+  },
+  {
+    "word": "fluids flu",
+    "chinese": "液体",
+    "num": 384
+  },
+  {
+    "word": "flute flu",
+    "chinese": "长笛",
+    "num": 385
+  },
+  {
+    "word": "flood",
+    "chinese": "洪水",
+    "num": 386
+  },
+  {
+    "word": "floor",
+    "chinese": "地板",
+    "num": 387
+  },
+  {
+    "word": "flowers fla",
+    "chinese": "花复数",
+    "num": 388
+  },
+  {
+    "word": "field fi",
+    "chinese": "领域",
+    "num": 389
+  },
+  {
+    "word": "finance office",
+    "chinese": "财务室",
+    "num": 390
+  },
+  {
+    "word": "financial results",
+    "chinese": "财务报表",
+    "num": 391
+  },
+  {
+    "word": "fingers",
+    "chinese": "手指复数",
+    "num": 392
+  },
+  {
+    "word": "films",
+    "chinese": "电影复数",
+    "num": 393
+  },
+  {
+    "word": "fire fa",
+    "chinese": "火",
+    "num": 394
+  },
+  {
+    "word": "firework fa",
+    "chinese": "烟火",
+    "num": 395
+  },
+  {
+    "word": "first draft",
+    "chinese": "第一稿",
+    "num": 396
+  },
+  {
+    "word": "fishing",
+    "chinese": "钓鱼",
+    "num": 397
+  },
+  {
+    "word": "fish farm",
+    "chinese": "渔场",
+    "num": 398
+  },
+  {
+    "word": "fish industry",
+    "chinese": "渔业",
+    "num": 399
+  },
+  {
+    "word": "fitness level",
+    "chinese": "体质水平",
+    "num": 400
+  },
+  {
+    "word": "rance",
+    "chinese": "法国",
+    "num": 401
+  },
+  {
+    "word": "free parking",
+    "chinese": "免费停车",
+    "num": 402
+  },
+  {
+    "word": "free meal",
+    "chinese": "免费餐",
+    "num": 403
+  },
+  {
+    "word": "free entry",
+    "chinese": "免票进入",
+    "num": 404
+  },
+  {
+    "word": "french cooking",
+    "chinese": "法式烹饪",
+    "num": 405
+  },
+  {
+    "word": "fresh food",
+    "chinese": "新鲜食材",
+    "num": 406
+  },
+  {
+    "word": "fridge",
+    "chinese": "冰箱",
+    "num": 407
+  },
+  {
+    "word": "friendship fren",
+    "chinese": "友情",
+    "num": 408
+  },
+  {
+    "word": "front",
+    "chinese": "前面",
+    "num": 409
+  },
+  {
+    "word": "fruit fru",
+    "chinese": "水果",
+    "num": 410
+  },
+  {
+    "word": "frustration",
+    "chinese": "挫折",
+    "num": 411
+  },
+  {
+    "word": "font",
+    "chinese": "字体",
+    "num": 412
+  },
+  {
+    "word": "fog",
+    "chinese": "雾",
+    "num": 413
+  },
+  {
+    "word": "freedom fri",
+    "chinese": "自由",
+    "num": 414
+  },
+  {
+    "word": "freight fre",
+    "chinese": "运输",
+    "num": 415
+  },
+  {
+    "word": "formal garden",
+    "chinese": "传统花园",
+    "num": 416
+  },
+  {
+    "word": "formal clothing",
+    "chinese": "正装",
+    "num": 417
+  },
+  {
+    "word": "forms",
+    "chinese": "表格复数",
+    "num": 418
+  },
+  {
+    "word": "food source",
+    "chinese": "食物来源",
+    "num": 419
+  },
+  {
+    "word": "footbridge",
+    "chinese": "天桥",
+    "num": 420
+  },
+  {
+    "word": "fountain fa",
+    "chinese": "喷泉",
+    "num": 421
+  },
+  {
+    "word": "furniture",
+    "chinese": "家具",
+    "num": 422
+  },
+  {
+    "word": "full time",
+    "chinese": "全职",
+    "num": 423
+  },
+  {
+    "word": "games",
+    "chinese": "游戏复数",
+    "num": 424
+  },
+  {
+    "word": "garden",
+    "chinese": "花园",
+    "num": 425
+  },
+  {
+    "word": "gardening",
+    "chinese": "园艺",
+    "num": 426
+  },
+  {
+    "word": "garage",
+    "chinese": "车库",
+    "num": 427
+  },
+  {
+    "word": "gallery",
+    "chinese": "画廊",
+    "num": 428
+  },
+  {
+    "word": "gaps",
+    "chinese": "缺口",
+    "num": 429
+  },
+  {
+    "word": "gene",
+    "chinese": "基因",
+    "num": 430
+  },
+  {
+    "word": "grant",
+    "chinese": "授予",
+    "num": 431
+  },
+  {
+    "word": "graphics",
+    "chinese": "图像复数",
+    "num": 432
+  },
+  {
+    "word": "gravity",
+    "chinese": "力",
+    "num": 433
+  },
+  {
+    "word": "grasses",
+    "chinese": "草复数",
+    "num": 434
+  },
+  {
+    "word": "great train robbery",
+    "chinese": "火车大劫案",
+    "num": 435
+  },
+  {
+    "word": "gender",
+    "chinese": "性别",
+    "num": 436
+  },
+  {
+    "word": "genetic",
+    "chinese": "遗传的",
+    "num": 437
+  },
+  {
+    "word": "general",
+    "chinese": "普遍的",
+    "num": 438
+  },
+  {
+    "word": "grain gre",
+    "chinese": "粮食",
+    "num": 439
+  },
+  {
+    "word": "growth opportunities",
+    "chinese": "增长机会",
+    "num": 440
+  },
+  {
+    "word": "ground gra",
+    "chinese": "地面",
+    "num": 441
+  },
+  {
+    "word": "ground floor",
+    "chinese": "一楼",
+    "num": 442
+  },
+  {
+    "word": "group discussion",
+    "chinese": "小组讨论",
+    "num": 443
+  },
+  {
+    "word": "glasses",
+    "chinese": "玻璃复数",
+    "num": 444
+  },
+  {
+    "word": "glass roof",
+    "chinese": "玻璃顶",
+    "num": 445
+  },
+  {
+    "word": "global market",
+    "chinese": "全球市场",
+    "num": 446
+  },
+  {
+    "word": "global payments",
+    "chinese": "国际收支",
+    "num": 447
+  },
+  {
+    "word": "gloves",
+    "chinese": "手套复数",
+    "num": 448
+  },
+  {
+    "word": "gold",
+    "chinese": "金",
+    "num": 449
+  },
+  {
+    "word": "goldfish",
+    "chinese": "金鱼",
+    "num": 450
+  },
+  {
+    "word": "good shoes",
+    "chinese": "好的鞋子",
+    "num": 451
+  },
+  {
+    "word": "good pay",
+    "chinese": "好的报酬",
+    "num": 452
+  },
+  {
+    "word": "government",
+    "chinese": "政府",
+    "num": 453
+  },
+  {
+    "word": "guests gests",
+    "chinese": "客人",
+    "num": 454
+  },
+  {
+    "word": "guitar",
+    "chinese": "吉他",
+    "num": 455
+  },
+  {
+    "word": "guide ga",
+    "chinese": "指导",
+    "num": 456
+  },
+  {
+    "word": "guided tour",
+    "chinese": "导览",
+    "num": 457
+  },
+  {
+    "word": "gun",
+    "chinese": "枪",
+    "num": 458
+  },
+  {
+    "word": "gym",
+    "chinese": "健身房",
+    "num": 459
+  },
+  {
+    "word": "hair he",
+    "chinese": "头发",
+    "num": 460
+  },
+  {
+    "word": "hairdresser he",
+    "chinese": "理发师",
+    "num": 461
+  },
+  {
+    "word": "hat",
+    "chinese": "帽子",
+    "num": 462
+  },
+  {
+    "word": "harbours",
+    "chinese": "港口复数",
+    "num": 463
+  },
+  {
+    "word": "hard",
+    "chinese": "困难",
+    "num": 464
+  },
+  {
+    "word": "harvest",
+    "chinese": "收获",
+    "num": 465
+  },
+  {
+    "word": "habitat",
+    "chinese": "栖息地",
+    "num": 466
+  },
+  {
+    "word": "handle",
+    "chinese": "手柄",
+    "num": 467
+  },
+  {
+    "word": "handouts",
+    "chinese": "讲义复数",
+    "num": 468
+  },
+  {
+    "word": "headache hede",
+    "chinese": "头疼",
+    "num": 469
+  },
+  {
+    "word": "head office",
+    "chinese": "总部",
+    "num": 470
+  },
+  {
+    "word": "health problem",
+    "chinese": "健康问题",
+    "num": 471
+  },
+  {
+    "word": "healthy soil",
+    "chinese": "健康土壤",
+    "num": 472
+  },
+  {
+    "word": "healthcare hel ke",
+    "chinese": "健康护理",
+    "num": 473
+  },
+  {
+    "word": "heart",
+    "chinese": "心脏",
+    "num": 474
+  },
+  {
+    "word": "heart rate",
+    "chinese": "心跳频率",
+    "num": 475
+  },
+  {
+    "word": "hearing",
+    "chinese": "听力",
+    "num": 476
+  },
+  {
+    "word": "heat hi",
+    "chinese": "热",
+    "num": 477
+  },
+  {
+    "word": "helmet helm",
+    "chinese": "头盔",
+    "num": 478
+  },
+  {
+    "word": "helicopter hel",
+    "chinese": "直升机",
+    "num": 479
+  },
+  {
+    "word": "height ha",
+    "chinese": "高度",
+    "num": 480
+  },
+  {
+    "word": "hero",
+    "chinese": "英雄",
+    "num": 481
+  },
+  {
+    "word": "high temperature",
+    "chinese": "高温",
+    "num": 482
+  },
+  {
+    "word": "high way",
+    "chinese": "公路",
+    "num": 483
+  },
+  {
+    "word": "history",
+    "chinese": "历史",
+    "num": 484
+  },
+  {
+    "word": "holidays",
+    "chinese": "度假复数",
+    "num": 485
+  },
+  {
+    "word": "home phone",
+    "chinese": "家庭电话",
+    "num": 486
+  },
+  {
+    "word": "hook",
+    "chinese": "钩子",
+    "num": 487
+  },
+  {
+    "word": "horses",
+    "chinese": "马",
+    "num": 488
+  },
+  {
+    "word": "horse riding",
+    "chinese": "骑马",
+    "num": 489
+  },
+  {
+    "word": "horror",
+    "chinese": "恐怖",
+    "num": 490
+  },
+  {
+    "word": "hostel",
+    "chinese": "旅社",
+    "num": 491
+  },
+  {
+    "word": "hospital",
+    "chinese": "医院",
+    "num": 492
+  },
+  {
+    "word": "hot water",
+    "chinese": "热水",
+    "num": 493
+  },
+  {
+    "word": "housing ha",
+    "chinese": "房屋",
+    "num": 494
+  },
+  {
+    "word": "huge increase",
+    "chinese": "巨大的增长",
+    "num": 495
+  },
+  {
+    "word": "hunger",
+    "chinese": "饥饿",
+    "num": 496
+  },
+  {
+    "word": "hunting",
+    "chinese": "打猎",
+    "num": 497
+  },
+  {
+    "word": "humidity",
+    "chinese": "湿度",
+    "num": 498
+  },
+  {
+    "word": "hurry up",
+    "chinese": "赶快",
+    "num": 499
+  },
+  {
+    "word": "ideas",
+    "chinese": "观点复数",
+    "num": 500
+  },
+  {
+    "word": "images",
+    "chinese": "图像复数",
+    "num": 501
+  },
+  {
+    "word": "impact effects",
+    "chinese": "影响效果",
+    "num": 502
+  },
+  {
+    "word": "in advance",
+    "chinese": "提前",
+    "num": 503
+  },
+  {
+    "word": "incineration plants",
+    "chinese": "垃圾焚烧厂",
+    "num": 504
+  },
+  {
+    "word": "increase",
+    "chinese": "增长",
+    "num": 505
+  },
+  {
+    "word": "income",
+    "chinese": "收入",
+    "num": 506
+  },
+  {
+    "word": "individual",
+    "chinese": "个人的",
+    "num": 507
+  },
+  {
+    "word": "industry",
+    "chinese": "工业",
+    "num": 508
+  },
+  {
+    "word": "information",
+    "chinese": "信息",
+    "num": 509
+  },
+  {
+    "word": "ink",
+    "chinese": "墨水",
+    "num": 510
+  },
+  {
+    "word": "innovation",
+    "chinese": "创新",
+    "num": 511
+  },
+  {
+    "word": "insects",
+    "chinese": "昆虫复数",
+    "num": 512
+  },
+  {
+    "word": "instinct",
+    "chinese": "直觉",
+    "num": 513
+  },
+  {
+    "word": "instructions",
+    "chinese": "操作指南复数",
+    "num": 514
+  },
+  {
+    "word": "insulation",
+    "chinese": "隔热层",
+    "num": 515
+  },
+  {
+    "word": "insurance",
+    "chinese": "保险",
+    "num": 516
+  },
+  {
+    "word": "insurance company",
+    "chinese": "保险公司",
+    "num": 517
+  },
+  {
+    "word": "intelligence",
+    "chinese": "智力",
+    "num": 518
+  },
+  {
+    "word": "intact",
+    "chinese": "完整的",
+    "num": 519
+  },
+  {
+    "word": "intensive",
+    "chinese": "加强的",
+    "num": 520
+  },
+  {
+    "word": "interests",
+    "chinese": "兴趣复数",
+    "num": 521
+  },
+  {
+    "word": "interest rates",
+    "chinese": "利率",
+    "num": 522
+  },
+  {
+    "word": "internal",
+    "chinese": "内部的",
+    "num": 523
+  },
+  {
+    "word": "internal clock",
+    "chinese": "生物钟",
+    "num": 524
+  },
+  {
+    "word": "international house",
+    "chinese": "国际交流中心",
+    "num": 525
+  },
+  {
+    "word": "internet",
+    "chinese": "互联网",
+    "num": 526
+  },
+  {
+    "word": "intermediate",
+    "chinese": "中间",
+    "num": 527
+  },
+  {
+    "word": "interview",
+    "chinese": "面试",
+    "num": 528
+  },
+  {
+    "word": "introduction",
+    "chinese": "介绍",
+    "num": 529
+  },
+  {
+    "word": "island",
+    "chinese": "岛",
+    "num": 530
+  },
+  {
+    "word": "taly",
+    "chinese": "意大利",
+    "num": 531
+  },
+  {
+    "word": "item",
+    "chinese": "物品",
+    "num": 532
+  },
+  {
+    "word": "anuary",
+    "chinese": "一月",
+    "num": 533
+  },
+  {
+    "word": "jazz",
+    "chinese": "爵士乐",
+    "num": 534
+  },
+  {
+    "word": "jeans",
+    "chinese": "牛仔裤复数",
+    "num": 535
+  },
+  {
+    "word": "jet engines end",
+    "chinese": "发动机复数",
+    "num": 536
+  },
+  {
+    "word": "jogging",
+    "chinese": "慢跑",
+    "num": 537
+  },
+  {
+    "word": "join",
+    "chinese": "加入",
+    "num": 538
+  },
+  {
+    "word": "joining fee",
+    "chinese": "入会费",
+    "num": 539
+  },
+  {
+    "word": "journal",
+    "chinese": "日记",
+    "num": 540
+  },
+  {
+    "word": "journalism",
+    "chinese": "新闻业",
+    "num": 541
+  },
+  {
+    "word": "judo",
+    "chinese": "柔道",
+    "num": 542
+  },
+  {
+    "word": "une",
+    "chinese": "六月",
+    "num": 543
+  },
+  {
+    "word": "uly",
+    "chinese": "七月",
+    "num": 544
+  },
+  {
+    "word": "keep fit",
+    "chinese": "保持健康",
+    "num": 545
+  },
+  {
+    "word": "keyboard ki",
+    "chinese": "键盘",
+    "num": 546
+  },
+  {
+    "word": "kilometers",
+    "chinese": "公复数",
+    "num": 547
+  },
+  {
+    "word": "kitchen",
+    "chinese": "厨房",
+    "num": 548
+  },
+  {
+    "word": "kitchen hand",
+    "chinese": "厨房帮工",
+    "num": 549
+  },
+  {
+    "word": "kidney",
+    "chinese": "肾",
+    "num": 550
+  },
+  {
+    "word": "knees ni",
+    "chinese": "膝盖复数",
+    "num": 551
+  },
+  {
+    "word": "knowledge sharing",
+    "chinese": "知识共享",
+    "num": 552
+  },
+  {
+    "word": "labour le",
+    "chinese": "劳动力",
+    "num": 553
+  },
+  {
+    "word": "laboratory",
+    "chinese": "实验室",
+    "num": 554
+  },
+  {
+    "word": "ladders",
+    "chinese": "梯子复数",
+    "num": 555
+  },
+  {
+    "word": "lakes le",
+    "chinese": "湖复数",
+    "num": 556
+  },
+  {
+    "word": "laptops",
+    "chinese": "笔记本电脑复数",
+    "num": 557
+  },
+  {
+    "word": "large office",
+    "chinese": "大办公室",
+    "num": 558
+  },
+  {
+    "word": "large scale",
+    "chinese": "大规模的",
+    "num": 559
+  },
+  {
+    "word": "laundry",
+    "chinese": "洗衣服",
+    "num": 560
+  },
+  {
+    "word": "leader li",
+    "chinese": "领导者",
+    "num": 561
+  },
+  {
+    "word": "leadership li",
+    "chinese": "领导力",
+    "num": 562
+  },
+  {
+    "word": "learner",
+    "chinese": "学习者",
+    "num": 563
+  },
+  {
+    "word": "leather le",
+    "chinese": "皮革",
+    "num": 564
+  },
+  {
+    "word": "legal action",
+    "chinese": "诉讼",
+    "num": 565
+  },
+  {
+    "word": "loans",
+    "chinese": "贷款复数",
+    "num": 566
+  },
+  {
+    "word": "local newspaper",
+    "chinese": "当地报纸",
+    "num": 567
+  },
+  {
+    "word": "location",
+    "chinese": "位置",
+    "num": 568
+  },
+  {
+    "word": "lock",
+    "chinese": "锁",
+    "num": 569
+  },
+  {
+    "word": "locker",
+    "chinese": "锁柜",
+    "num": 570
+  },
+  {
+    "word": "long stick",
+    "chinese": "长棍子",
+    "num": 571
+  },
+  {
+    "word": "long tables",
+    "chinese": "长桌",
+    "num": 572
+  },
+  {
+    "word": "lounge la",
+    "chinese": "客厅",
+    "num": 573
+  },
+  {
+    "word": "low impact",
+    "chinese": "低影响力",
+    "num": 574
+  },
+  {
+    "word": "investment",
+    "chinese": "低风险投资",
+    "num": 575
+  },
+  {
+    "word": "loyalty",
+    "chinese": "忠诚",
+    "num": 576
+  },
+  {
+    "word": "license la",
+    "chinese": "执照",
+    "num": 577
+  },
+  {
+    "word": "lids",
+    "chinese": "盖子复数",
+    "num": 578
+  },
+  {
+    "word": "lifespan la",
+    "chinese": "寿命",
+    "num": 579
+  },
+  {
+    "word": "lighting la",
+    "chinese": "照明",
+    "num": 580
+  },
+  {
+    "word": "light dark",
+    "chinese": "昏暗的光线",
+    "num": 581
+  },
+  {
+    "word": "listening",
+    "chinese": "听力",
+    "num": 582
+  },
+  {
+    "word": "liquid",
+    "chinese": "液体",
+    "num": 583
+  },
+  {
+    "word": "limestone la",
+    "chinese": "石灰石",
+    "num": 584
+  },
+  {
+    "word": "link",
+    "chinese": "链接",
+    "num": 585
+  },
+  {
+    "word": "live nearby",
+    "chinese": "住在附近",
+    "num": 586
+  },
+  {
+    "word": "lizard",
+    "chinese": "蜥蜴",
+    "num": 587
+  },
+  {
+    "word": "machines",
+    "chinese": "机器复数",
+    "num": 588
+  },
+  {
+    "word": "magazines",
+    "chinese": "杂志复数",
+    "num": 589
+  },
+  {
+    "word": "magic",
+    "chinese": "魔法",
+    "num": 590
+  },
+  {
+    "word": "mammals",
+    "chinese": "哺乳动物复数",
+    "num": 591
+  },
+  {
+    "word": "manager",
+    "chinese": "经理",
+    "num": 592
+  },
+  {
+    "word": "management",
+    "chinese": "管理",
+    "num": 593
+  },
+  {
+    "word": "adj",
+    "chinese": "人工制造",
+    "num": 594
+  },
+  {
+    "word": "marketing",
+    "chinese": "市场营销",
+    "num": 595
+  },
+  {
+    "word": "market garden",
+    "chinese": "商品菜园",
+    "num": 596
+  },
+  {
+    "word": "materials",
+    "chinese": "材料复数",
+    "num": 597
+  },
+  {
+    "word": "math",
+    "chinese": "数学",
+    "num": 598
+  },
+  {
+    "word": "mathematics",
+    "chinese": "数学",
+    "num": 599
+  },
+  {
+    "word": "mature",
+    "chinese": "成熟",
+    "num": 600
+  },
+  {
+    "word": "male me",
+    "chinese": "男性",
+    "num": 601
+  },
+  {
+    "word": "male and female",
+    "chinese": "男人和女人",
+    "num": 602
+  },
+  {
+    "word": "main hall",
+    "chinese": "大厅",
+    "num": 603
+  },
+  {
+    "word": "massage",
+    "chinese": "按摩",
+    "num": 604
+  },
+  {
+    "word": "ay me",
+    "chinese": "五月",
+    "num": 605
+  },
+  {
+    "word": "meat mi",
+    "chinese": "肉",
+    "num": 606
+  },
+  {
+    "word": "media mi",
+    "chinese": "媒体",
+    "num": 607
+  },
+  {
+    "word": "media room",
+    "chinese": "媒体室",
+    "num": 608
+  },
+  {
+    "word": "medicines medsn",
+    "chinese": "药",
+    "num": 609
+  },
+  {
+    "word": "meetings mi",
+    "chinese": "会议",
+    "num": 610
+  },
+  {
+    "word": "membership memb",
+    "chinese": "会员",
+    "num": 611
+  },
+  {
+    "word": "memory mem",
+    "chinese": "记忆",
+    "num": 612
+  },
+  {
+    "word": "mental ment",
+    "chinese": "心理的",
+    "num": 613
+  },
+  {
+    "word": "messages mes",
+    "chinese": "消息复数",
+    "num": 614
+  },
+  {
+    "word": "metal met",
+    "chinese": "金属",
+    "num": 615
+  },
+  {
+    "word": "method me",
+    "chinese": "方法",
+    "num": 616
+  },
+  {
+    "word": "exico meks",
+    "chinese": "墨西哥",
+    "num": 617
+  },
+  {
+    "word": "microscope ma",
+    "chinese": "显微镜",
+    "num": 618
+  },
+  {
+    "word": "migrate ma",
+    "chinese": "迁移",
+    "num": 619
+  },
+  {
+    "word": "migration ma",
+    "chinese": "移民",
+    "num": 620
+  },
+  {
+    "word": "minerals",
+    "chinese": "矿物复数",
+    "num": 621
+  },
+  {
+    "word": "minibus",
+    "chinese": "小型巴士",
+    "num": 622
+  },
+  {
+    "word": "minutes minits",
+    "chinese": "分钟复数",
+    "num": 623
+  },
+  {
+    "word": "mirror",
+    "chinese": "镜子",
+    "num": 624
+  },
+  {
+    "word": "missed",
+    "chinese": "错过",
+    "num": 625
+  },
+  {
+    "word": "model",
+    "chinese": "模型",
+    "num": 626
+  },
+  {
+    "word": "module",
+    "chinese": "单元",
+    "num": 627
+  },
+  {
+    "word": "moist",
+    "chinese": "潮湿",
+    "num": 628
+  },
+  {
+    "word": "money management",
+    "chinese": "财富管理",
+    "num": 629
+  },
+  {
+    "word": "months",
+    "chinese": "月",
+    "num": 630
+  },
+  {
+    "word": "monthly",
+    "chinese": "每月",
+    "num": 631
+  },
+  {
+    "word": "motivation",
+    "chinese": "动机",
+    "num": 632
+  },
+  {
+    "word": "mountains ma",
+    "chinese": "山复数",
+    "num": 633
+  },
+  {
+    "word": "monuments",
+    "chinese": "纪念碑复数",
+    "num": 634
+  },
+  {
+    "word": "mood mu",
+    "chinese": "心情",
+    "num": 635
+  },
+  {
+    "word": "move around",
+    "chinese": "走来走去",
+    "num": 636
+  },
+  {
+    "word": "museum mju",
+    "chinese": "博物馆",
+    "num": 637
+  },
+  {
+    "word": "muscle pain",
+    "chinese": "肌肉疼痛",
+    "num": 638
+  },
+  {
+    "word": "mushrooms",
+    "chinese": "蘑菇复数",
+    "num": 639
+  },
+  {
+    "word": "national park",
+    "chinese": "国家公园",
+    "num": 640
+  },
+  {
+    "word": "national holidays",
+    "chinese": "公共假期",
+    "num": 641
+  },
+  {
+    "word": "nature ne",
+    "chinese": "自然",
+    "num": 642
+  },
+  {
+    "word": "natural medicine",
+    "chinese": "天然药物",
+    "num": 643
+  },
+  {
+    "word": "navigational",
+    "chinese": "航行的",
+    "num": 644
+  },
+  {
+    "word": "necklace nekl",
+    "chinese": "项链",
+    "num": 645
+  },
+  {
+    "word": "negative neg",
+    "chinese": "消极的",
+    "num": 646
+  },
+  {
+    "word": "neighbours ne",
+    "chinese": "邻居复数",
+    "num": 647
+  },
+  {
+    "word": "network netw",
+    "chinese": "网络",
+    "num": 648
+  },
+  {
+    "word": "newspaper nju zpe",
+    "chinese": "报纸",
+    "num": 649
+  },
+  {
+    "word": "new varieties",
+    "chinese": "新品种复数",
+    "num": 650
+  },
+  {
+    "word": "next steps",
+    "chinese": "下一步",
+    "num": 651
+  },
+  {
+    "word": "nurse",
+    "chinese": "护士",
+    "num": 652
+  },
+  {
+    "word": "nursing",
+    "chinese": "护理",
+    "num": 653
+  },
+  {
+    "word": "nursing care",
+    "chinese": "护理",
+    "num": 654
+  },
+  {
+    "word": "nursery",
+    "chinese": "托儿所",
+    "num": 655
+  },
+  {
+    "word": "nutrition",
+    "chinese": "营养",
+    "num": 656
+  },
+  {
+    "word": "normal",
+    "chinese": "正常的",
+    "num": 657
+  },
+  {
+    "word": "note-taking",
+    "chinese": "做笔记",
+    "num": 658
+  },
+  {
+    "word": "ovember",
+    "chinese": "十一月",
+    "num": 659
+  },
+  {
+    "word": "noise",
+    "chinese": "噪音",
+    "num": 660
+  },
+  {
+    "word": "orthland",
+    "chinese": "北部",
+    "num": 661
+  },
+  {
+    "word": "orthern tar",
+    "chinese": "北方之星",
+    "num": 662
+  },
+  {
+    "word": "observation",
+    "chinese": "观察",
+    "num": 663
+  },
+  {
+    "word": "ocean conditions",
+    "chinese": "海洋状况",
+    "num": 664
+  },
+  {
+    "word": "ocean currents",
+    "chinese": "洋流",
+    "num": 665
+  },
+  {
+    "word": "ctober",
+    "chinese": "十月",
+    "num": 666
+  },
+  {
+    "word": "office assistant",
+    "chinese": "行政助理",
+    "num": 667
+  },
+  {
+    "word": "old clothes",
+    "chinese": "旧衣服",
+    "num": 668
+  },
+  {
+    "word": "old fish village",
+    "chinese": "老渔村",
+    "num": 669
+  },
+  {
+    "word": "oil filter",
+    "chinese": "滤油器",
+    "num": 670
+  },
+  {
+    "word": "online",
+    "chinese": "线上",
+    "num": 671
+  },
+  {
+    "word": "opera house",
+    "chinese": "歌剧院",
+    "num": 672
+  },
+  {
+    "word": "organic",
+    "chinese": "有机的",
+    "num": 673
+  },
+  {
+    "word": "organisation",
+    "chinese": "组织复数",
+    "num": 674
+  },
+  {
+    "word": "orientation",
+    "chinese": "方向",
+    "num": 675
+  },
+  {
+    "word": "ovens",
+    "chinese": "烤箱复数",
+    "num": 676
+  },
+  {
+    "word": "overfill ov",
+    "chinese": "装满",
+    "num": 677
+  },
+  {
+    "word": "overdue books",
+    "chinese": "过期书复数",
+    "num": 678
+  },
+  {
+    "word": "overfishing ov",
+    "chinese": "过度捕捞",
+    "num": 679
+  },
+  {
+    "word": "outside",
+    "chinese": "外面",
+    "num": 680
+  },
+  {
+    "word": "oxygen",
+    "chinese": "氧气",
+    "num": 681
+  },
+  {
+    "word": "packaging",
+    "chinese": "包装",
+    "num": 682
+  },
+  {
+    "word": "pain pe",
+    "chinese": "疼痛",
+    "num": 683
+  },
+  {
+    "word": "painter pe",
+    "chinese": "油漆工",
+    "num": 684
+  },
+  {
+    "word": "patients pe",
+    "chinese": "病人复数",
+    "num": 685
+  },
+  {
+    "word": "paragraph",
+    "chinese": "段落",
+    "num": 686
+  },
+  {
+    "word": "parking",
+    "chinese": "停车",
+    "num": 687
+  },
+  {
+    "word": "parking lot",
+    "chinese": "停车场",
+    "num": 688
+  },
+  {
+    "word": "partners",
+    "chinese": "搭档复数",
+    "num": 689
+  },
+  {
+    "word": "parties",
+    "chinese": "聚会复数",
+    "num": 690
+  },
+  {
+    "word": "patterns",
+    "chinese": "图案复数",
+    "num": 691
+  },
+  {
+    "word": "passport",
+    "chinese": "护照",
+    "num": 692
+  },
+  {
+    "word": "passport photos",
+    "chinese": "护照照片",
+    "num": 693
+  },
+  {
+    "word": "pay attention",
+    "chinese": "注意",
+    "num": 694
+  },
+  {
+    "word": "payment pe",
+    "chinese": "付款",
+    "num": 695
+  },
+  {
+    "word": "pay in cash",
+    "chinese": "付现",
+    "num": 696
+  },
+  {
+    "word": "peak pi",
+    "chinese": "顶点",
+    "num": 697
+  },
+  {
+    "word": "peak season",
+    "chinese": "旺季",
+    "num": 698
+  },
+  {
+    "word": "peer group",
+    "chinese": "同伴",
+    "num": 699
+  },
+  {
+    "word": "pencils pens",
+    "chinese": "铅笔复数",
+    "num": 700
+  },
+  {
+    "word": "performance",
+    "chinese": "表现",
+    "num": 701
+  },
+  {
+    "word": "personal",
+    "chinese": "私人的",
+    "num": 702
+  },
+  {
+    "word": "personality",
+    "chinese": "个性",
+    "num": 703
+  },
+  {
+    "word": "persuading",
+    "chinese": "说服",
+    "num": 704
+  },
+  {
+    "word": "pets pet",
+    "chinese": "宠物复数",
+    "num": 705
+  },
+  {
+    "word": "pet meat",
+    "chinese": "宠物食品",
+    "num": 706
+  },
+  {
+    "word": "petrol station petr",
+    "chinese": "加油站",
+    "num": 707
+  },
+  {
+    "word": "pest pest",
+    "chinese": "害虫",
+    "num": 708
+  },
+  {
+    "word": "phone interview",
+    "chinese": "电话面试",
+    "num": 709
+  },
+  {
+    "word": "photo card",
+    "chinese": "相片卡",
+    "num": 710
+  },
+  {
+    "word": "photocopy",
+    "chinese": "复印",
+    "num": 711
+  },
+  {
+    "word": "photographs",
+    "chinese": "图像复数",
+    "num": 712
+  },
+  {
+    "word": "piano",
+    "chinese": "钢琴",
+    "num": 713
+  },
+  {
+    "word": "pianist",
+    "chinese": "钢琴家",
+    "num": 714
+  },
+  {
+    "word": "planning",
+    "chinese": "规划",
+    "num": 715
+  },
+  {
+    "word": "play area",
+    "chinese": "操场",
+    "num": 716
+  },
+  {
+    "word": "plastics",
+    "chinese": "塑料复数",
+    "num": 717
+  },
+  {
+    "word": "plastic bag",
+    "chinese": "塑料袋",
+    "num": 718
+  },
+  {
+    "word": "plates ple",
+    "chinese": "盘子复数",
+    "num": 719
+  },
+  {
+    "word": "platforms",
+    "chinese": "平台复数",
+    "num": 720
+  },
+  {
+    "word": "pleasure ple",
+    "chinese": "愉快",
+    "num": 721
+  },
+  {
+    "word": "picnic",
+    "chinese": "餐",
+    "num": 722
+  },
+  {
+    "word": "pine forests pa",
+    "chinese": "松树林",
+    "num": 723
+  },
+  {
+    "word": "pollution",
+    "chinese": "污染",
+    "num": 724
+  },
+  {
+    "word": "police",
+    "chinese": "警察",
+    "num": 725
+  },
+  {
+    "word": "potatoes",
+    "chinese": "土豆复数",
+    "num": 726
+  },
+  {
+    "word": "pounds pa",
+    "chinese": "英镑复数",
+    "num": 727
+  },
+  {
+    "word": "policies",
+    "chinese": "政策复数",
+    "num": 728
+  },
+  {
+    "word": "politician",
+    "chinese": "政治家",
+    "num": 729
+  },
+  {
+    "word": "political",
+    "chinese": "政治的",
+    "num": 730
+  },
+  {
+    "word": "politics",
+    "chinese": "政治",
+    "num": 731
+  },
+  {
+    "word": "pond",
+    "chinese": "池塘",
+    "num": 732
+  },
+  {
+    "word": "portable",
+    "chinese": "便携的",
+    "num": 733
+  },
+  {
+    "word": "post",
+    "chinese": "邮寄",
+    "num": 734
+  },
+  {
+    "word": "postbox",
+    "chinese": "邮箱",
+    "num": 735
+  },
+  {
+    "word": "pots",
+    "chinese": "壶复数",
+    "num": 736
+  },
+  {
+    "word": "pottery",
+    "chinese": "陶器",
+    "num": 737
+  },
+  {
+    "word": "poverty",
+    "chinese": "贫困",
+    "num": 738
+  },
+  {
+    "word": "practices",
+    "chinese": "练习复数",
+    "num": 739
+  },
+  {
+    "word": "practical",
+    "chinese": "实践的",
+    "num": 740
+  },
+  {
+    "word": "predators",
+    "chinese": "捕食者复数",
+    "num": 741
+  },
+  {
+    "word": "predicting",
+    "chinese": "预测",
+    "num": 742
+  },
+  {
+    "word": "prepared",
+    "chinese": "准备好的",
+    "num": 743
+  },
+  {
+    "word": "presentations prez",
+    "chinese": "演讲复数",
+    "num": 744
+  },
+  {
+    "word": "pressure pre",
+    "chinese": "压力",
+    "num": 745
+  },
+  {
+    "word": "prevalent prev",
+    "chinese": "流行的",
+    "num": 746
+  },
+  {
+    "word": "price pra",
+    "chinese": "价格",
+    "num": 747
+  },
+  {
+    "word": "primary pra",
+    "chinese": "初级的",
+    "num": 748
+  },
+  {
+    "word": "primary school",
+    "chinese": "小学",
+    "num": 749
+  },
+  {
+    "word": "prison",
+    "chinese": "监狱",
+    "num": 750
+  },
+  {
+    "word": "priority pra",
+    "chinese": "优先",
+    "num": 751
+  },
+  {
+    "word": "printing",
+    "chinese": "打印",
+    "num": 752
+  },
+  {
+    "word": "prizes pra",
+    "chinese": "奖赏复数",
+    "num": 753
+  },
+  {
+    "word": "programmes",
+    "chinese": "方案复数",
+    "num": 754
+  },
+  {
+    "word": "problem solving",
+    "chinese": "解决问题",
+    "num": 755
+  },
+  {
+    "word": "process",
+    "chinese": "加工过程",
+    "num": 756
+  },
+  {
+    "word": "procedure",
+    "chinese": "程序",
+    "num": 757
+  },
+  {
+    "word": "production",
+    "chinese": "产品",
+    "num": 758
+  },
+  {
+    "word": "products",
+    "chinese": "产品复数",
+    "num": 759
+  },
+  {
+    "word": "profits",
+    "chinese": "利润",
+    "num": 760
+  },
+  {
+    "word": "project",
+    "chinese": "项目",
+    "num": 761
+  },
+  {
+    "word": "project request",
+    "chinese": "项目要求",
+    "num": 762
+  },
+  {
+    "word": "promotion",
+    "chinese": "推广",
+    "num": 763
+  },
+  {
+    "word": "protection",
+    "chinese": "保护",
+    "num": 764
+  },
+  {
+    "word": "public transportation",
+    "chinese": "公共交通",
+    "num": 765
+  },
+  {
+    "word": "publishing",
+    "chinese": "出版",
+    "num": 766
+  },
+  {
+    "word": "purple",
+    "chinese": "紫色",
+    "num": 767
+  },
+  {
+    "word": "qualification",
+    "chinese": "合格",
+    "num": 768
+  },
+  {
+    "word": "questions kwest",
+    "chinese": "问题复数",
+    "num": 769
+  },
+  {
+    "word": "quiet kwa",
+    "chinese": "安静",
+    "num": 770
+  },
+  {
+    "word": "quiz",
+    "chinese": "测验",
+    "num": 771
+  },
+  {
+    "word": "race re",
+    "chinese": "竞赛",
+    "num": 772
+  },
+  {
+    "word": "radio re",
+    "chinese": "收音机",
+    "num": 773
+  },
+  {
+    "word": "rainbow re",
+    "chinese": "彩虹",
+    "num": 774
+  },
+  {
+    "word": "rainwear re",
+    "chinese": "雨衣",
+    "num": 775
+  },
+  {
+    "word": "random",
+    "chinese": "随机",
+    "num": 776
+  },
+  {
+    "word": "rationally",
+    "chinese": "理性的",
+    "num": 777
+  },
+  {
+    "word": "reading ri",
+    "chinese": "阅读",
+    "num": 778
+  },
+  {
+    "word": "realism",
+    "chinese": "现实主义",
+    "num": 779
+  },
+  {
+    "word": "reasonable ri",
+    "chinese": "合理的",
+    "num": 780
+  },
+  {
+    "word": "reception",
+    "chinese": "前台",
+    "num": 781
+  },
+  {
+    "word": "receptionist",
+    "chinese": "接待员",
+    "num": 782
+  },
+  {
+    "word": "record",
+    "chinese": "记录",
+    "num": 783
+  },
+  {
+    "word": "recommendation rek",
+    "chinese": "推荐",
+    "num": 784
+  },
+  {
+    "word": "recycling ri sa",
+    "chinese": "循环",
+    "num": 785
+  },
+  {
+    "word": "red blood cells",
+    "chinese": "血红细胞",
+    "num": 786
+  },
+  {
+    "word": "red flag",
+    "chinese": "红旗",
+    "num": 787
+  },
+  {
+    "word": "reference ref",
+    "chinese": "参考",
+    "num": 788
+  },
+  {
+    "word": "reflective",
+    "chinese": "反思",
+    "num": 789
+  },
+  {
+    "word": "refreshments",
+    "chinese": "饮料复数",
+    "num": 790
+  },
+  {
+    "word": "region ri",
+    "chinese": "地区",
+    "num": 791
+  },
+  {
+    "word": "regulations regj",
+    "chinese": "规定复数",
+    "num": 792
+  },
+  {
+    "word": "relative rel",
+    "chinese": "亲戚",
+    "num": 793
+  },
+  {
+    "word": "relationship",
+    "chinese": "关系",
+    "num": 794
+  },
+  {
+    "word": "relaxation ri",
+    "chinese": "放松",
+    "num": 795
+  },
+  {
+    "word": "reliable",
+    "chinese": "信赖",
+    "num": 796
+  },
+  {
+    "word": "religions",
+    "chinese": "宗教复数",
+    "num": 797
+  },
+  {
+    "word": "remote communities",
+    "chinese": "偏远社区",
+    "num": 798
+  },
+  {
+    "word": "residents",
+    "chinese": "居民复数",
+    "num": 799
+  },
+  {
+    "word": "restaurant restr",
+    "chinese": "餐馆",
+    "num": 800
+  },
+  {
+    "word": "research",
+    "chinese": "研究",
+    "num": 801
+  },
+  {
+    "word": "respond to emails",
+    "chinese": "回复邮件",
+    "num": 802
+  },
+  {
+    "word": "resources",
+    "chinese": "资源复数",
+    "num": 803
+  },
+  {
+    "word": "resources room",
+    "chinese": "资料室",
+    "num": 804
+  },
+  {
+    "word": "restrictions",
+    "chinese": "限制复数",
+    "num": 805
+  },
+  {
+    "word": "retail ri te",
+    "chinese": "零售",
+    "num": 806
+  },
+  {
+    "word": "retrained ri tren adj",
+    "chinese": "再培训",
+    "num": 807
+  },
+  {
+    "word": "return tickets",
+    "chinese": "回程票",
+    "num": 808
+  },
+  {
+    "word": "repeated",
+    "chinese": "复的",
+    "num": 809
+  },
+  {
+    "word": "repel",
+    "chinese": "抵御",
+    "num": 810
+  },
+  {
+    "word": "reports",
+    "chinese": "报告复数",
+    "num": 811
+  },
+  {
+    "word": "report writing",
+    "chinese": "报告写作",
+    "num": 812
+  },
+  {
+    "word": "representative repr",
+    "chinese": "代表",
+    "num": 813
+  },
+  {
+    "word": "reproduction ri",
+    "chinese": "繁殖",
+    "num": 814
+  },
+  {
+    "word": "reservation rez",
+    "chinese": "预定",
+    "num": 815
+  },
+  {
+    "word": "responsibility",
+    "chinese": "责任",
+    "num": 816
+  },
+  {
+    "word": "review",
+    "chinese": "回顾",
+    "num": 817
+  },
+  {
+    "word": "reward",
+    "chinese": "报酬",
+    "num": 818
+  },
+  {
+    "word": "reusable ri ju",
+    "chinese": "可复利用的",
+    "num": 819
+  },
+  {
+    "word": "ring",
+    "chinese": "耳熟能详",
+    "num": 820
+  },
+  {
+    "word": "risk",
+    "chinese": "风险",
+    "num": 821
+  },
+  {
+    "word": "rivals ra",
+    "chinese": "竞争者复数",
+    "num": 822
+  },
+  {
+    "word": "roads",
+    "chinese": "道路复数",
+    "num": 823
+  },
+  {
+    "word": "rose garden",
+    "chinese": "玫瑰园",
+    "num": 824
+  },
+  {
+    "word": "roof ru",
+    "chinese": "屋顶",
+    "num": 825
+  },
+  {
+    "word": "room service",
+    "chinese": "客房服务",
+    "num": 826
+  },
+  {
+    "word": "roots ru",
+    "chinese": "根复数",
+    "num": 827
+  },
+  {
+    "word": "rubber",
+    "chinese": "橡胶",
+    "num": 828
+  },
+  {
+    "word": "rubber blanket",
+    "chinese": "橡胶垫",
+    "num": 829
+  },
+  {
+    "word": "rubbish",
+    "chinese": "垃圾",
+    "num": 830
+  },
+  {
+    "word": "running",
+    "chinese": "跑步",
+    "num": 831
+  },
+  {
+    "word": "rural",
+    "chinese": "乡下的",
+    "num": 832
+  },
+  {
+    "word": "rush",
+    "chinese": "冲进",
+    "num": 833
+  },
+  {
+    "word": "sacred se",
+    "chinese": "圣神的",
+    "num": 834
+  },
+  {
+    "word": "safety se",
+    "chinese": "安全",
+    "num": 835
+  },
+  {
+    "word": "safety rules",
+    "chinese": "安全条款复数",
+    "num": 836
+  },
+  {
+    "word": "salads",
+    "chinese": "沙拉复数",
+    "num": 837
+  },
+  {
+    "word": "sales se",
+    "chinese": "销售额",
+    "num": 838
+  },
+  {
+    "word": "sales manager",
+    "chinese": "销售经理",
+    "num": 839
+  },
+  {
+    "word": "salt",
+    "chinese": "盐",
+    "num": 840
+  },
+  {
+    "word": "sailing se",
+    "chinese": "航行",
+    "num": 841
+  },
+  {
+    "word": "sand",
+    "chinese": "沙子",
+    "num": 842
+  },
+  {
+    "word": "sandy",
+    "chinese": "含沙的",
+    "num": 843
+  },
+  {
+    "word": "sandwiches",
+    "chinese": "三明治复数",
+    "num": 844
+  },
+  {
+    "word": "samples",
+    "chinese": "例子复数",
+    "num": 845
+  },
+  {
+    "word": "satisfaction",
+    "chinese": "满意",
+    "num": 846
+  },
+  {
+    "word": "satisfactory",
+    "chinese": "令人满意的",
+    "num": 847
+  },
+  {
+    "word": "salary",
+    "chinese": "工资",
+    "num": 848
+  },
+  {
+    "word": "scarf",
+    "chinese": "围巾",
+    "num": 849
+  },
+  {
+    "word": "scenery si",
+    "chinese": "风景",
+    "num": 850
+  },
+  {
+    "word": "cotland",
+    "chinese": "苏格兰",
+    "num": 851
+  },
+  {
+    "word": "schedule",
+    "chinese": "日程表",
+    "num": 852
+  },
+  {
+    "word": "school fees",
+    "chinese": "学费复数",
+    "num": 853
+  },
+  {
+    "word": "screen skri",
+    "chinese": "屏幕",
+    "num": 854
+  },
+  {
+    "word": "seafood si fu",
+    "chinese": "海鲜",
+    "num": 855
+  },
+  {
+    "word": "seagrass",
+    "chinese": "海草",
+    "num": 856
+  },
+  {
+    "word": "search habits",
+    "chinese": "搜索习惯",
+    "num": 857
+  },
+  {
+    "word": "seat reservation",
+    "chinese": "座位预定",
+    "num": 858
+  },
+  {
+    "word": "seals sil",
+    "chinese": "海豹复数",
+    "num": 859
+  },
+  {
+    "word": "secondary sek",
+    "chinese": "中等的",
+    "num": 860
+  },
+  {
+    "word": "security",
+    "chinese": "安全",
+    "num": 861
+  },
+  {
+    "word": "seeds si",
+    "chinese": "种子复数",
+    "num": 862
+  },
+  {
+    "word": "select",
+    "chinese": "选择",
+    "num": 863
+  },
+  {
+    "word": "send newsletters",
+    "chinese": "发送简报",
+    "num": 864
+  },
+  {
+    "word": "senior management",
+    "chinese": "高级管理",
+    "num": 865
+  },
+  {
+    "word": "services",
+    "chinese": "服务复数",
+    "num": 866
+  },
+  {
+    "word": "sex seks",
+    "chinese": "性别",
+    "num": 867
+  },
+  {
+    "word": "shallow",
+    "chinese": "浅的",
+    "num": 868
+  },
+  {
+    "word": "shared",
+    "chinese": "分享的",
+    "num": 869
+  },
+  {
+    "word": "share ideas",
+    "chinese": "分享想法",
+    "num": 870
+  },
+  {
+    "word": "sharks",
+    "chinese": "鲨鱼复数",
+    "num": 871
+  },
+  {
+    "word": "sharp",
+    "chinese": "锋利的",
+    "num": 872
+  },
+  {
+    "word": "shelf",
+    "chinese": "架子",
+    "num": 873
+  },
+  {
+    "word": "shipping",
+    "chinese": "运送",
+    "num": 874
+  },
+  {
+    "word": "shrimp",
+    "chinese": "虾",
+    "num": 875
+  },
+  {
+    "word": "shoppers",
+    "chinese": "购物者复数",
+    "num": 876
+  },
+  {
+    "word": "shopping",
+    "chinese": "购物",
+    "num": 877
+  },
+  {
+    "word": "shortlist",
+    "chinese": "候选名单",
+    "num": 878
+  },
+  {
+    "word": "shower",
+    "chinese": "淋浴",
+    "num": 879
+  },
+  {
+    "word": "slang",
+    "chinese": "俚语",
+    "num": 880
+  },
+  {
+    "word": "sleeping bag",
+    "chinese": "睡袋",
+    "num": 881
+  },
+  {
+    "word": "sick pay",
+    "chinese": "病假工资",
+    "num": 882
+  },
+  {
+    "word": "side gate",
+    "chinese": "侧门",
+    "num": 883
+  },
+  {
+    "word": "signature",
+    "chinese": "签名",
+    "num": 884
+  },
+  {
+    "word": "silence sa",
+    "chinese": "安静",
+    "num": 885
+  },
+  {
+    "word": "silver paper",
+    "chinese": "锡纸",
+    "num": 886
+  },
+  {
+    "word": "similar",
+    "chinese": "相似的",
+    "num": 887
+  },
+  {
+    "word": "sites sa",
+    "chinese": "地点复数",
+    "num": 888
+  },
+  {
+    "word": "situational",
+    "chinese": "处境",
+    "num": 889
+  },
+  {
+    "word": "skills",
+    "chinese": "技能复数",
+    "num": 890
+  },
+  {
+    "word": "skin",
+    "chinese": "皮肤",
+    "num": 891
+  },
+  {
+    "word": "smell smel",
+    "chinese": "闻到",
+    "num": 892
+  },
+  {
+    "word": "smoking",
+    "chinese": "抽烟",
+    "num": 893
+  },
+  {
+    "word": "smooth road",
+    "chinese": "道路畅通",
+    "num": 894
+  },
+  {
+    "word": "snake sne",
+    "chinese": "蛇",
+    "num": 895
+  },
+  {
+    "word": "staff",
+    "chinese": "员工",
+    "num": 896
+  },
+  {
+    "word": "stairs ste",
+    "chinese": "楼梯复数",
+    "num": 897
+  },
+  {
+    "word": "station ste",
+    "chinese": "车站",
+    "num": 898
+  },
+  {
+    "word": "statistics",
+    "chinese": "统计",
+    "num": 899
+  },
+  {
+    "word": "status ste",
+    "chinese": "地位",
+    "num": 900
+  },
+  {
+    "word": "stand",
+    "chinese": "站立",
+    "num": 901
+  },
+  {
+    "word": "standard grade",
+    "chinese": "标准等级",
+    "num": 902
+  },
+  {
+    "word": "standard of teaching",
+    "chinese": "教学标准",
+    "num": 903
+  },
+  {
+    "word": "stage ste",
+    "chinese": "舞台",
+    "num": 904
+  },
+  {
+    "word": "steel sti",
+    "chinese": "钢",
+    "num": 905
+  },
+  {
+    "word": "stems stem",
+    "chinese": "茎复数",
+    "num": 906
+  },
+  {
+    "word": "strangers stre",
+    "chinese": "陌生人复数",
+    "num": 907
+  },
+  {
+    "word": "strategies",
+    "chinese": "策略复数",
+    "num": 908
+  },
+  {
+    "word": "strain stre",
+    "chinese": "紧绷",
+    "num": 909
+  },
+  {
+    "word": "strength stre",
+    "chinese": "力",
+    "num": 910
+  },
+  {
+    "word": "stress stres",
+    "chinese": "压力",
+    "num": 911
+  },
+  {
+    "word": "string",
+    "chinese": "绳子",
+    "num": 912
+  },
+  {
+    "word": "stolen",
+    "chinese": "偷窃的",
+    "num": 913
+  },
+  {
+    "word": "structure",
+    "chinese": "结构",
+    "num": 914
+  },
+  {
+    "word": "store",
+    "chinese": "商店",
+    "num": 915
+  },
+  {
+    "word": "storm",
+    "chinese": "风暴",
+    "num": 916
+  },
+  {
+    "word": "stomach",
+    "chinese": "胃",
+    "num": 917
+  },
+  {
+    "word": "studio stju",
+    "chinese": "工作室",
+    "num": 918
+  },
+  {
+    "word": "student card",
+    "chinese": "学生卡",
+    "num": 919
+  },
+  {
+    "word": "student loan",
+    "chinese": "学生贷款",
+    "num": 920
+  },
+  {
+    "word": "student support",
+    "chinese": "学生支持",
+    "num": 921
+  },
+  {
+    "word": "style sta",
+    "chinese": "风格",
+    "num": 922
+  },
+  {
+    "word": "pain spein",
+    "chinese": "西班牙",
+    "num": 923
+  },
+  {
+    "word": "spare keys",
+    "chinese": "备用钥匙",
+    "num": 924
+  },
+  {
+    "word": "speakers spi",
+    "chinese": "演讲人复数",
+    "num": 925
+  },
+  {
+    "word": "special code",
+    "chinese": "专用代码",
+    "num": 926
+  },
+  {
+    "word": "speeches spi",
+    "chinese": "演说复数",
+    "num": 927
+  },
+  {
+    "word": "speed spi",
+    "chinese": "速度",
+    "num": 928
+  },
+  {
+    "word": "splash ride",
+    "chinese": "水上摩托",
+    "num": 929
+  },
+  {
+    "word": "spine spa",
+    "chinese": "刺",
+    "num": 930
+  },
+  {
+    "word": "sports center",
+    "chinese": "运动中心",
+    "num": 931
+  },
+  {
+    "word": "sport injury",
+    "chinese": "运动损伤",
+    "num": 932
+  },
+  {
+    "word": "surface",
+    "chinese": "表面",
+    "num": 933
+  },
+  {
+    "word": "surveys",
+    "chinese": "调查复数",
+    "num": 934
+  },
+  {
+    "word": "survival",
+    "chinese": "幸存",
+    "num": 935
+  },
+  {
+    "word": "sugar",
+    "chinese": "糖",
+    "num": 936
+  },
+  {
+    "word": "sunset",
+    "chinese": "日落",
+    "num": 937
+  },
+  {
+    "word": "supermarket su",
+    "chinese": "超市",
+    "num": 938
+  },
+  {
+    "word": "supervise teams",
+    "chinese": "监督团队",
+    "num": 939
+  },
+  {
+    "word": "supportive",
+    "chinese": "支持的",
+    "num": 940
+  },
+  {
+    "word": "surprise",
+    "chinese": "惊喜",
+    "num": 941
+  },
+  {
+    "word": "sustainable",
+    "chinese": "可持续的",
+    "num": 942
+  },
+  {
+    "word": "swimming pool",
+    "chinese": "游泳池",
+    "num": 943
+  },
+  {
+    "word": "social",
+    "chinese": "社会的",
+    "num": 944
+  },
+  {
+    "word": "soccer",
+    "chinese": "足球",
+    "num": 945
+  },
+  {
+    "word": "software",
+    "chinese": "软件",
+    "num": 946
+  },
+  {
+    "word": "soil",
+    "chinese": "土地",
+    "num": 947
+  },
+  {
+    "word": "soil conditioner",
+    "chinese": "土壤调节器",
+    "num": 948
+  },
+  {
+    "word": "solar",
+    "chinese": "太阳能",
+    "num": 949
+  },
+  {
+    "word": "solid",
+    "chinese": "固体",
+    "num": 950
+  },
+  {
+    "word": "solution",
+    "chinese": "解决",
+    "num": 951
+  },
+  {
+    "word": "sort",
+    "chinese": "分类",
+    "num": 952
+  },
+  {
+    "word": "sound effect",
+    "chinese": "音效",
+    "num": 953
+  },
+  {
+    "word": "poor sound quality",
+    "chinese": "音质很差",
+    "num": 954
+  },
+  {
+    "word": "soup su",
+    "chinese": "汤",
+    "num": 955
+  },
+  {
+    "word": "southern urope",
+    "chinese": "欧洲南部",
+    "num": 956
+  },
+  {
+    "word": "system",
+    "chinese": "系统",
+    "num": 957
+  },
+  {
+    "word": "sweetener swi",
+    "chinese": "甜味剂",
+    "num": 958
+  },
+  {
+    "word": "talent",
+    "chinese": "天赋",
+    "num": 959
+  },
+  {
+    "word": "tail te",
+    "chinese": "尾巴",
+    "num": 960
+  },
+  {
+    "word": "tank",
+    "chinese": "罐",
+    "num": 961
+  },
+  {
+    "word": "take photos",
+    "chinese": "照相",
+    "num": 962
+  },
+  {
+    "word": "task",
+    "chinese": "任务",
+    "num": 963
+  },
+  {
+    "word": "tax",
+    "chinese": "税",
+    "num": 964
+  },
+  {
+    "word": "tax number",
+    "chinese": "税号",
+    "num": 965
+  },
+  {
+    "word": "taxi",
+    "chinese": "出租车",
+    "num": 966
+  },
+  {
+    "word": "teaching experience",
+    "chinese": "教学经验",
+    "num": 967
+  },
+  {
+    "word": "teenagers ti",
+    "chinese": "青少年复数",
+    "num": 968
+  },
+  {
+    "word": "teeth ti",
+    "chinese": "牙齿复数",
+    "num": 969
+  },
+  {
+    "word": "team leaders",
+    "chinese": "领队复数",
+    "num": 970
+  },
+  {
+    "word": "teamwork ti",
+    "chinese": "团队合作",
+    "num": 971
+  },
+  {
+    "word": "technical tekn",
+    "chinese": "技术的",
+    "num": 972
+  },
+  {
+    "word": "technician tek",
+    "chinese": "技术员",
+    "num": 973
+  },
+  {
+    "word": "technology tek",
+    "chinese": "技术",
+    "num": 974
+  },
+  {
+    "word": "telephone interview",
+    "chinese": "电话面试",
+    "num": 975
+  },
+  {
+    "word": "temperature tempr",
+    "chinese": "温度",
+    "num": 976
+  },
+  {
+    "word": "temple templ",
+    "chinese": "寺庙",
+    "num": 977
+  },
+  {
+    "word": "tents tents",
+    "chinese": "帐篷复数",
+    "num": 978
+  },
+  {
+    "word": "tennis ten",
+    "chinese": "网球",
+    "num": 979
+  },
+  {
+    "word": "tennis court",
+    "chinese": "网球场",
+    "num": 980
+  },
+  {
+    "word": "terrace ter",
+    "chinese": "阳台",
+    "num": 981
+  },
+  {
+    "word": "tests test",
+    "chinese": "测试复数",
+    "num": 982
+  },
+  {
+    "word": "textbooks",
+    "chinese": "教材复数",
+    "num": 983
+  },
+  {
+    "word": "theatre",
+    "chinese": "剧院",
+    "num": 984
+  },
+  {
+    "word": "theme",
+    "chinese": "主题",
+    "num": 985
+  },
+  {
+    "word": "theory",
+    "chinese": "理论",
+    "num": 986
+  },
+  {
+    "word": "thunderstorm",
+    "chinese": "雷雨",
+    "num": 987
+  },
+  {
+    "word": "tickets",
+    "chinese": "票复数",
+    "num": 988
+  },
+  {
+    "word": "tides ta",
+    "chinese": "潮水复数",
+    "num": 989
+  },
+  {
+    "word": "time consuming",
+    "chinese": "耗费时间",
+    "num": 990
+  },
+  {
+    "word": "timetable ta",
+    "chinese": "时间表",
+    "num": 991
+  },
+  {
+    "word": "tone",
+    "chinese": "语调",
+    "num": 992
+  },
+  {
+    "word": "tools tu",
+    "chinese": "工具复数",
+    "num": 993
+  },
+  {
+    "word": "touching",
+    "chinese": "感人的",
+    "num": 994
+  },
+  {
+    "word": "tour",
+    "chinese": "观光",
+    "num": 995
+  },
+  {
+    "word": "tourism",
+    "chinese": "旅游业",
+    "num": 996
+  },
+  {
+    "word": "tourists",
+    "chinese": "游客复数",
+    "num": 997
+  },
+  {
+    "word": "tourist office",
+    "chinese": "游客咨询",
+    "num": 998
+  },
+  {
+    "word": "towel ta",
+    "chinese": "毛巾",
+    "num": 999
+  },
+  {
+    "word": "tower restaurant",
+    "chinese": "旋转餐厅",
+    "num": 1000
+  },
+  {
+    "word": "tracking protection",
+    "chinese": "跟踪保护",
+    "num": 1001
+  },
+  {
+    "word": "trade tre",
+    "chinese": "贸易",
+    "num": 1002
+  },
+  {
+    "word": "traditional tools",
+    "chinese": "传统工具",
+    "num": 1003
+  },
+  {
+    "word": "traffic",
+    "chinese": "交通",
+    "num": 1004
+  },
+  {
+    "word": "traffic flow",
+    "chinese": "车流",
+    "num": 1005
+  },
+  {
+    "word": "traffic light",
+    "chinese": "红绿灯",
+    "num": 1006
+  },
+  {
+    "word": "transport",
+    "chinese": "贸易",
+    "num": 1007
+  },
+  {
+    "word": "training tre",
+    "chinese": "培训",
+    "num": 1008
+  },
+  {
+    "word": "traveling",
+    "chinese": "旅行",
+    "num": 1009
+  },
+  {
+    "word": "tribes tra",
+    "chinese": "部落复数",
+    "num": 1010
+  },
+  {
+    "word": "trousers tra",
+    "chinese": "裤子复数",
+    "num": 1011
+  },
+  {
+    "word": "truck",
+    "chinese": "卡车",
+    "num": 1012
+  },
+  {
+    "word": "turn",
+    "chinese": "转动",
+    "num": 1013
+  },
+  {
+    "word": "tutor tju",
+    "chinese": "导师",
+    "num": 1014
+  },
+  {
+    "word": "tutorials tju",
+    "chinese": "辅导复数",
+    "num": 1015
+  },
+  {
+    "word": "tunnel",
+    "chinese": "管道",
+    "num": 1016
+  },
+  {
+    "word": "umbrella",
+    "chinese": "雨伞",
+    "num": 1017
+  },
+  {
+    "word": "underground",
+    "chinese": "地下",
+    "num": 1018
+  },
+  {
+    "word": "undersea world",
+    "chinese": "海底世界",
+    "num": 1019
+  },
+  {
+    "word": "unfriendly",
+    "chinese": "不友好的",
+    "num": 1020
+  },
+  {
+    "word": "unfurnished",
+    "chinese": "无家具的",
+    "num": 1021
+  },
+  {
+    "word": "unnatural",
+    "chinese": "不自然的",
+    "num": 1022
+  },
+  {
+    "word": "unlimited",
+    "chinese": "无限的",
+    "num": 1023
+  },
+  {
+    "word": "uniform ju",
+    "chinese": "制服",
+    "num": 1024
+  },
+  {
+    "word": "university ju",
+    "chinese": "大学",
+    "num": 1025
+  },
+  {
+    "word": "unpredictable",
+    "chinese": "变幻莫测的",
+    "num": 1026
+  },
+  {
+    "word": "urban",
+    "chinese": "城市",
+    "num": 1027
+  },
+  {
+    "word": "useless ju",
+    "chinese": "无用的",
+    "num": 1028
+  },
+  {
+    "word": "vacation",
+    "chinese": "假期",
+    "num": 1029
+  },
+  {
+    "word": "variety",
+    "chinese": "多样",
+    "num": 1030
+  },
+  {
+    "word": "vertical",
+    "chinese": "垂直的",
+    "num": 1031
+  },
+  {
+    "word": "vegetarian ved",
+    "chinese": "素食者",
+    "num": 1032
+  },
+  {
+    "word": "videotape",
+    "chinese": "录像带",
+    "num": 1033
+  },
+  {
+    "word": "view vju",
+    "chinese": "视",
+    "num": 1034
+  },
+  {
+    "word": "viewing shelter",
+    "chinese": "观测点",
+    "num": 1035
+  },
+  {
+    "word": "viewpoint vju",
+    "chinese": "视角",
+    "num": 1036
+  },
+  {
+    "word": "village",
+    "chinese": "乡村",
+    "num": 1037
+  },
+  {
+    "word": "visa vi",
+    "chinese": "签证",
+    "num": 1038
+  },
+  {
+    "word": "visitors",
+    "chinese": "游客复数",
+    "num": 1039
+  },
+  {
+    "word": "vision",
+    "chinese": "视力",
+    "num": 1040
+  },
+  {
+    "word": "vitamin",
+    "chinese": "维生素",
+    "num": 1041
+  },
+  {
+    "word": "volcanic ash",
+    "chinese": "火山灰",
+    "num": 1042
+  },
+  {
+    "word": "wallet",
+    "chinese": "钱包",
+    "num": 1043
+  },
+  {
+    "word": "waterfall",
+    "chinese": "瀑布",
+    "num": 1044
+  },
+  {
+    "word": "water level",
+    "chinese": "水位",
+    "num": 1045
+  },
+  {
+    "word": "waterproof",
+    "chinese": "防水",
+    "num": 1046
+  },
+  {
+    "word": "waiter we",
+    "chinese": "服务员",
+    "num": 1047
+  },
+  {
+    "word": "walking boots",
+    "chinese": "徒步鞋",
+    "num": 1048
+  },
+  {
+    "word": "washing",
+    "chinese": "洗",
+    "num": 1049
+  },
+  {
+    "word": "waste we",
+    "chinese": "浪费",
+    "num": 1050
+  },
+  {
+    "word": "wealthy people",
+    "chinese": "富人",
+    "num": 1051
+  },
+  {
+    "word": "weather we",
+    "chinese": "天气",
+    "num": 1052
+  },
+  {
+    "word": "website websa",
+    "chinese": "网站",
+    "num": 1053
+  },
+  {
+    "word": "welfare welfe",
+    "chinese": "福利",
+    "num": 1054
+  },
+  {
+    "word": "whales we",
+    "chinese": "鲸鱼",
+    "num": 1055
+  },
+  {
+    "word": "wheels hwi",
+    "chinese": "轮子",
+    "num": 1056
+  },
+  {
+    "word": "white gold",
+    "chinese": "白金",
+    "num": 1057
+  },
+  {
+    "word": "windmills",
+    "chinese": "风车复数",
+    "num": 1058
+  },
+  {
+    "word": "wind surfing",
+    "chinese": "冲浪",
+    "num": 1059
+  },
+  {
+    "word": "willing",
+    "chinese": "自愿的",
+    "num": 1060
+  },
+  {
+    "word": "window locks",
+    "chinese": "窗户锁复数",
+    "num": 1061
+  },
+  {
+    "word": "window view",
+    "chinese": "窗景",
+    "num": 1062
+  },
+  {
+    "word": "wild wa",
+    "chinese": "生的",
+    "num": 1063
+  },
+  {
+    "word": "wings",
+    "chinese": "翅膀复数",
+    "num": 1064
+  },
+  {
+    "word": "wires wa",
+    "chinese": "线圈复数",
+    "num": 1065
+  },
+  {
+    "word": "written",
+    "chinese": "书面的",
+    "num": 1066
+  },
+  {
+    "word": "written work",
+    "chinese": "书面作业",
+    "num": 1067
+  },
+  {
+    "word": "workbooks",
+    "chinese": "练习本复数",
+    "num": 1068
+  },
+  {
+    "word": "workforce",
+    "chinese": "劳动力",
+    "num": 1069
+  },
+  {
+    "word": "workshop",
+    "chinese": "研讨会",
+    "num": 1070
+  },
+  {
+    "word": "woodland",
+    "chinese": "林地",
+    "num": 1071
+  },
+  {
+    "word": "wool",
+    "chinese": "羊毛",
+    "num": 1072
+  },
+  {
+    "word": "absence",
+    "chinese": "缺乏缺席",
+    "num": 1073
+  },
+  {
+    "word": "accident",
+    "chinese": "事故意外",
+    "num": 1074
+  },
+  {
+    "word": "accommodation",
+    "chinese": "住处调节",
+    "num": 1075
+  },
+  {
+    "word": "acid",
+    "chinese": "酸",
+    "num": 1076
+  },
+  {
+    "word": "acknowledgement",
+    "chinese": "承认确认",
+    "num": 1077
+  },
+  {
+    "word": "addition",
+    "chinese": "添加增加物",
+    "num": 1078
+  },
+  {
+    "word": "advanced",
+    "chinese": "先进的高级的",
+    "num": 1079
+  },
+  {
+    "word": "advertise",
+    "chinese": "做广告",
+    "num": 1080
+  },
+  {
+    "word": "ageing aging",
+    "chinese": "材料自然或人为的老化",
+    "num": 1081
+  },
+  {
+    "word": "agriculture",
+    "chinese": "农业农耕",
+    "num": 1082
+  },
+  {
+    "word": "air quality",
+    "chinese": "空气质",
+    "num": 1083
+  },
+  {
+    "word": "allowance",
+    "chinese": "津贴允许",
+    "num": 1084
+  },
+  {
+    "word": "alternative energy",
+    "chinese": "可替代能源",
+    "num": 1085
+  },
+  {
+    "word": "ancestor nsest",
+    "chinese": "始祖祖先",
+    "num": 1086
+  },
+  {
+    "word": "antibiotics",
+    "chinese": "抗生素抗生学",
+    "num": 1087
+  },
+  {
+    "word": "antifreeze",
+    "chinese": "防冻剂",
+    "num": 1088
+  },
+  {
+    "word": "antiseptic",
+    "chinese": "防腐的抗菌的",
+    "num": 1089
+  },
+  {
+    "word": "apartment",
+    "chinese": "公寓房间",
+    "num": 1090
+  },
+  {
+    "word": "apology",
+    "chinese": "道歉",
+    "num": 1091
+  },
+  {
+    "word": "appearance",
+    "chinese": "外观出现",
+    "num": 1092
+  },
+  {
+    "word": "application",
+    "chinese": "应用申请",
+    "num": 1093
+  },
+  {
+    "word": "archaeological sites",
+    "chinese": "遗址",
+    "num": 1094
+  },
+  {
+    "word": "architecture kitekt",
+    "chinese": "建筑学建筑风格",
+    "num": 1095
+  },
+  {
+    "word": "army",
+    "chinese": "陆军军队",
+    "num": 1096
+  },
+  {
+    "word": "arrangement",
+    "chinese": "布置整理",
+    "num": 1097
+  },
+  {
+    "word": "artificial",
+    "chinese": "人工的人造的假的",
+    "num": 1098
+  },
+  {
+    "word": "artificial light",
+    "chinese": "人造光",
+    "num": 1099
+  },
+  {
+    "word": "assurance",
+    "chinese": "保证担保",
+    "num": 1100
+  },
+  {
+    "word": "athlete li",
+    "chinese": "运动员",
+    "num": 1101
+  },
+  {
+    "word": "atmosphere",
+    "chinese": "气氛大气",
+    "num": 1102
+  },
+  {
+    "word": "audience",
+    "chinese": "观众听众",
+    "num": 1103
+  },
+  {
+    "word": "authorisation",
+    "chinese": "授权批准",
+    "num": 1104
+  },
+  {
+    "word": "availability",
+    "chinese": "可用性有效性",
+    "num": 1105
+  },
+  {
+    "word": "available",
+    "chinese": "可获得的",
+    "num": 1106
+  },
+  {
+    "word": "back injury",
+    "chinese": "背部损伤",
+    "num": 1107
+  },
+  {
+    "word": "backdoor",
+    "chinese": "后门",
+    "num": 1108
+  },
+  {
+    "word": "background",
+    "chinese": "背景",
+    "num": 1109
+  },
+  {
+    "word": "bacteria",
+    "chinese": "微细菌",
+    "num": 1110
+  },
+  {
+    "word": "beginning",
+    "chinese": "开始起点",
+    "num": 1111
+  },
+  {
+    "word": "behavior",
+    "chinese": "行为举止",
+    "num": 1112
+  },
+  {
+    "word": "belief",
+    "chinese": "相信信赖信仰",
+    "num": 1113
+  },
+  {
+    "word": "biologist ba",
+    "chinese": "生物学家",
+    "num": 1114
+  },
+  {
+    "word": "biography ba",
+    "chinese": "传记",
+    "num": 1115
+  },
+  {
+    "word": "bird watching",
+    "chinese": "鸟类观察",
+    "num": 1116
+  },
+  {
+    "word": "bone",
+    "chinese": "骨骨骼",
+    "num": 1117
+  },
+  {
+    "word": "board",
+    "chinese": "董事会木板甲板",
+    "num": 1118
+  },
+  {
+    "word": "booth bu",
+    "chinese": "货摊",
+    "num": 1119
+  },
+  {
+    "word": "broken",
+    "chinese": "破碎的坏掉的",
+    "num": 1120
+  },
+  {
+    "word": "brushes",
+    "chinese": "刷子画笔灌木丛",
+    "num": 1121
+  },
+  {
+    "word": "bucket",
+    "chinese": "桶水桶",
+    "num": 1122
+  },
+  {
+    "word": "budget",
+    "chinese": "预算预算费",
+    "num": 1123
+  },
+  {
+    "word": "building blocks",
+    "chinese": "积木",
+    "num": 1124
+  },
+  {
+    "word": "cafeteria",
+    "chinese": "餐厅",
+    "num": 1125
+  },
+  {
+    "word": "calculator",
+    "chinese": "计算器",
+    "num": 1126
+  },
+  {
+    "word": "calm",
+    "chinese": "静的平静的",
+    "num": 1127
+  },
+  {
+    "word": "capacity",
+    "chinese": "能力容",
+    "num": 1128
+  },
+  {
+    "word": "capture",
+    "chinese": "俘获夺得捕获",
+    "num": 1129
+  },
+  {
+    "word": "caravan",
+    "chinese": "可供居住的大篷车",
+    "num": 1130
+  },
+  {
+    "word": "cargo",
+    "chinese": "货物船货",
+    "num": 1131
+  },
+  {
+    "word": "carpets",
+    "chinese": "纺地毯",
+    "num": 1132
+  },
+  {
+    "word": "card",
+    "chinese": "卡片",
+    "num": 1133
+  },
+  {
+    "word": "carton",
+    "chinese": "纸板箱",
+    "num": 1134
+  },
+  {
+    "word": "category",
+    "chinese": "种类分类",
+    "num": 1135
+  },
+  {
+    "word": "caves keivz",
+    "chinese": "洞穴",
+    "num": 1136
+  },
+  {
+    "word": "ceremony ser",
+    "chinese": "典礼仪式",
+    "num": 1137
+  },
+  {
+    "word": "celebrations sel",
+    "chinese": "庆典庆祝会",
+    "num": 1138
+  },
+  {
+    "word": "cement",
+    "chinese": "水泥接合剂",
+    "num": 1139
+  },
+  {
+    "word": "center sent",
+    "chinese": "中心",
+    "num": 1140
+  },
+  {
+    "word": "chairman",
+    "chinese": "主席",
+    "num": 1141
+  },
+  {
+    "word": "chairperson",
+    "chinese": "主席",
+    "num": 1142
+  },
+  {
+    "word": "charity",
+    "chinese": "慈善",
+    "num": 1143
+  },
+  {
+    "word": "chancellor",
+    "chinese": "总理校长",
+    "num": 1144
+  },
+  {
+    "word": "chapter",
+    "chinese": "章回",
+    "num": 1145
+  },
+  {
+    "word": "chick",
+    "chinese": "小鸡小鸟",
+    "num": 1146
+  },
+  {
+    "word": "chief executive",
+    "chinese": "行政长官",
+    "num": 1147
+  },
+  {
+    "word": "choppy",
+    "chinese": "波涛汹涌的波浪起伏的",
+    "num": 1148
+  },
+  {
+    "word": "circle",
+    "chinese": "循环周期",
+    "num": 1149
+  },
+  {
+    "word": "classification",
+    "chinese": "分类类别",
+    "num": 1150
+  },
+  {
+    "word": "client kla",
+    "chinese": "客户顾客",
+    "num": 1151
+  },
+  {
+    "word": "clinic",
+    "chinese": "临床诊所卫生所",
+    "num": 1152
+  },
+  {
+    "word": "coach",
+    "chinese": "教练",
+    "num": 1153
+  },
+  {
+    "word": "coal mine",
+    "chinese": "煤矿",
+    "num": 1154
+  },
+  {
+    "word": "coconut",
+    "chinese": "椰子",
+    "num": 1155
+  },
+  {
+    "word": "collection",
+    "chinese": "采集聚集",
+    "num": 1156
+  },
+  {
+    "word": "colourfulness",
+    "chinese": "多色彩",
+    "num": 1157
+  },
+  {
+    "word": "commemorate",
+    "chinese": "庆祝纪念",
+    "num": 1158
+  },
+  {
+    "word": "comment",
+    "chinese": "评论意见",
+    "num": 1159
+  },
+  {
+    "word": "commerce",
+    "chinese": "贸易商业",
+    "num": 1160
+  },
+  {
+    "word": "commercial",
+    "chinese": "商业的营利的",
+    "num": 1161
+  },
+  {
+    "word": "community",
+    "chinese": "社区",
+    "num": 1162
+  },
+  {
+    "word": "compensation",
+    "chinese": "补偿报酬",
+    "num": 1163
+  },
+  {
+    "word": "companionship",
+    "chinese": "友谊陪伴",
+    "num": 1164
+  },
+  {
+    "word": "complaint",
+    "chinese": "抱怨诉苦",
+    "num": 1165
+  },
+  {
+    "word": "completion",
+    "chinese": "完成结束",
+    "num": 1166
+  },
+  {
+    "word": "compulsory",
+    "chinese": "义务的必修的",
+    "num": 1167
+  },
+  {
+    "word": "conclusion",
+    "chinese": "结论结局",
+    "num": 1168
+  },
+  {
+    "word": "condition",
+    "chinese": "条件情况",
+    "num": 1169
+  },
+  {
+    "word": "condo",
+    "chinese": "公寓大厦",
+    "num": 1170
+  },
+  {
+    "word": "confuse",
+    "chinese": "使混乱使困惑",
+    "num": 1171
+  },
+  {
+    "word": "congratulations",
+    "chinese": "祝贺恭喜",
+    "num": 1172
+  },
+  {
+    "word": "consumer",
+    "chinese": "消费者",
+    "num": 1173
+  },
+  {
+    "word": "container",
+    "chinese": "容器",
+    "num": 1174
+  },
+  {
+    "word": "contract",
+    "chinese": "合同",
+    "num": 1175
+  },
+  {
+    "word": "contribution",
+    "chinese": "贡献捐献",
+    "num": 1176
+  },
+  {
+    "word": "controversial",
+    "chinese": "有争议的有争论的",
+    "num": 1177
+  },
+  {
+    "word": "convenient",
+    "chinese": "方便的",
+    "num": 1178
+  },
+  {
+    "word": "cooperation",
+    "chinese": "合作协作",
+    "num": 1179
+  },
+  {
+    "word": "corporate",
+    "chinese": "公司的企业的",
+    "num": 1180
+  },
+  {
+    "word": "correspondence",
+    "chinese": "通信一致",
+    "num": 1181
+  },
+  {
+    "word": "corner",
+    "chinese": "角落拐角处",
+    "num": 1182
+  },
+  {
+    "word": "corridor",
+    "chinese": "走廊",
+    "num": 1183
+  },
+  {
+    "word": "cosmetics",
+    "chinese": "化妆品装饰品",
+    "num": 1184
+  },
+  {
+    "word": "cost",
+    "chinese": "费用代价",
+    "num": 1185
+  },
+  {
+    "word": "council house ka",
+    "chinese": "市政厅",
+    "num": 1186
+  },
+  {
+    "word": "coursework",
+    "chinese": "作业课程论文",
+    "num": 1187
+  },
+  {
+    "word": "cotton",
+    "chinese": "棉花棉布",
+    "num": 1188
+  },
+  {
+    "word": "cream kri",
+    "chinese": "奶油",
+    "num": 1189
+  },
+  {
+    "word": "criminal fiction",
+    "chinese": "犯罪小说",
+    "num": 1190
+  },
+  {
+    "word": "critical",
+    "chinese": "批评的爱挑剔的",
+    "num": 1191
+  },
+  {
+    "word": "crocodile",
+    "chinese": "鳄鱼",
+    "num": 1192
+  },
+  {
+    "word": "cubicle kju",
+    "chinese": "小卧室小隔间",
+    "num": 1193
+  },
+  {
+    "word": "cultivate",
+    "chinese": "培养陶冶",
+    "num": 1194
+  },
+  {
+    "word": "cutlery",
+    "chinese": "餐具",
+    "num": 1195
+  },
+  {
+    "word": "cultural awareness",
+    "chinese": "文化意识",
+    "num": 1196
+  },
+  {
+    "word": "decoration dek",
+    "chinese": "装饰",
+    "num": 1197
+  },
+  {
+    "word": "deck dek",
+    "chinese": "甲板",
+    "num": 1198
+  },
+  {
+    "word": "decision",
+    "chinese": "决定决心",
+    "num": 1199
+  },
+  {
+    "word": "delivery",
+    "chinese": "交付",
+    "num": 1200
+  },
+  {
+    "word": "demonstration dem",
+    "chinese": "示范证明",
+    "num": 1201
+  },
+  {
+    "word": "department",
+    "chinese": "部部门",
+    "num": 1202
+  },
+  {
+    "word": "depth dep",
+    "chinese": "深度深奥",
+    "num": 1203
+  },
+  {
+    "word": "descend",
+    "chinese": "下降下去",
+    "num": 1204
+  },
+  {
+    "word": "developing di vel",
+    "chinese": "发展中的生长的",
+    "num": 1205
+  },
+  {
+    "word": "device",
+    "chinese": "装置策略",
+    "num": 1206
+  },
+  {
+    "word": "dialogue da",
+    "chinese": "对话",
+    "num": 1207
+  },
+  {
+    "word": "discipline",
+    "chinese": "学科纪律",
+    "num": 1208
+  },
+  {
+    "word": "digestion da",
+    "chinese": "消化",
+    "num": 1209
+  },
+  {
+    "word": "disguise",
+    "chinese": "掩饰假装",
+    "num": 1210
+  },
+  {
+    "word": "display",
+    "chinese": "显示炫耀",
+    "num": 1211
+  },
+  {
+    "word": "dispute",
+    "chinese": "辩论争吵",
+    "num": 1212
+  },
+  {
+    "word": "distract",
+    "chinese": "转移分心",
+    "num": 1213
+  },
+  {
+    "word": "disturbance",
+    "chinese": "干扰骚乱",
+    "num": 1214
+  },
+  {
+    "word": "diversity da",
+    "chinese": "多样性差异",
+    "num": 1215
+  },
+  {
+    "word": "diving mask da",
+    "chinese": "潜水镜",
+    "num": 1216
+  },
+  {
+    "word": "document",
+    "chinese": "文件公文",
+    "num": 1217
+  },
+  {
+    "word": "doer du",
+    "chinese": "实干家行为者",
+    "num": 1218
+  },
+  {
+    "word": "dominate",
+    "chinese": "控制支配",
+    "num": 1219
+  },
+  {
+    "word": "downstairs da",
+    "chinese": "楼下的",
+    "num": 1220
+  },
+  {
+    "word": "downhill da",
+    "chinese": "下坡",
+    "num": 1221
+  },
+  {
+    "word": "draft",
+    "chinese": "草稿",
+    "num": 1222
+  },
+  {
+    "word": "driving license dra",
+    "chinese": "驾照",
+    "num": 1223
+  },
+  {
+    "word": "doubt da",
+    "chinese": "怀疑疑问",
+    "num": 1224
+  },
+  {
+    "word": "durable",
+    "chinese": "耐用的持久的",
+    "num": 1225
+  },
+  {
+    "word": "dynamics da",
+    "chinese": "动力学力学",
+    "num": 1226
+  },
+  {
+    "word": "eagle",
+    "chinese": "鹰",
+    "num": 1227
+  },
+  {
+    "word": "eco-friendly",
+    "chinese": "对生态环境友好的",
+    "num": 1228
+  },
+  {
+    "word": "edible ed",
+    "chinese": "可食用的",
+    "num": 1229
+  },
+  {
+    "word": "effective",
+    "chinese": "有效的起作用的",
+    "num": 1230
+  },
+  {
+    "word": "electrical goods",
+    "chinese": "电子产品",
+    "num": 1231
+  },
+  {
+    "word": "electrical system",
+    "chinese": "电气系统",
+    "num": 1232
+  },
+  {
+    "word": "electronical",
+    "chinese": "电子的",
+    "num": 1233
+  },
+  {
+    "word": "elephant el",
+    "chinese": "象",
+    "num": 1234
+  },
+  {
+    "word": "emission",
+    "chinese": "光热等的发射散发",
+    "num": 1235
+  },
+  {
+    "word": "emperor emp",
+    "chinese": "皇帝君主",
+    "num": 1236
+  },
+  {
+    "word": "enclosure",
+    "chinese": "光热等的发射散发",
+    "num": 1237
+  },
+  {
+    "word": "en",
+    "chinese": "节省能源的",
+    "num": 1238
+  },
+  {
+    "word": "enjoyable",
+    "chinese": "快乐的有乐趣的",
+    "num": 1239
+  },
+  {
+    "word": "enlargement",
+    "chinese": "放大放大的照片",
+    "num": 1240
+  },
+  {
+    "word": "enquiry",
+    "chinese": "询问询盘",
+    "num": 1241
+  },
+  {
+    "word": "enthusiastic",
+    "chinese": "热情的热心的",
+    "num": 1242
+  },
+  {
+    "word": "estimate est",
+    "chinese": "估计估",
+    "num": 1243
+  },
+  {
+    "word": "ethnics",
+    "chinese": "人种学",
+    "num": 1244
+  },
+  {
+    "word": "evaporation",
+    "chinese": "蒸发消失",
+    "num": 1245
+  },
+  {
+    "word": "evolution",
+    "chinese": "演变进化论",
+    "num": 1246
+  },
+  {
+    "word": "excessive",
+    "chinese": "过多的极度的",
+    "num": 1247
+  },
+  {
+    "word": "exhibition eks",
+    "chinese": "展览展览会",
+    "num": 1248
+  },
+  {
+    "word": "expectation ekspek te",
+    "chinese": "期待预期",
+    "num": 1249
+  },
+  {
+    "word": "explanation ekspl",
+    "chinese": "说明解释",
+    "num": 1250
+  },
+  {
+    "word": "exploration ekspl",
+    "chinese": "探测探究",
+    "num": 1251
+  },
+  {
+    "word": "export eksp",
+    "chinese": "输出出口",
+    "num": 1252
+  },
+  {
+    "word": "extinction",
+    "chinese": "灭绝消失",
+    "num": 1253
+  },
+  {
+    "word": "eye contact",
+    "chinese": "眼神交会",
+    "num": 1254
+  },
+  {
+    "word": "ai",
+    "chinese": "引人注目的耀眼的",
+    "num": 1255
+  },
+  {
+    "word": "facility",
+    "chinese": "设施设备",
+    "num": 1256
+  },
+  {
+    "word": "farming",
+    "chinese": "农业耕作",
+    "num": 1257
+  },
+  {
+    "word": "fasion designer",
+    "chinese": "时尚设计师",
+    "num": 1258
+  },
+  {
+    "word": "faucet",
+    "chinese": "水龙头",
+    "num": 1259
+  },
+  {
+    "word": "feature fi",
+    "chinese": "特色特征",
+    "num": 1260
+  },
+  {
+    "word": "ferry fer",
+    "chinese": "渡船摆渡",
+    "num": 1261
+  },
+  {
+    "word": "fertilizer",
+    "chinese": "肥料",
+    "num": 1262
+  },
+  {
+    "word": "figure",
+    "chinese": "数字人物图形",
+    "num": 1263
+  },
+  {
+    "word": "file fa",
+    "chinese": "文件档案",
+    "num": 1264
+  },
+  {
+    "word": "filmed",
+    "chinese": "拍摄",
+    "num": 1265
+  },
+  {
+    "word": "fireplace fa",
+    "chinese": "壁炉",
+    "num": 1266
+  },
+  {
+    "word": "fishing license la",
+    "chinese": "执照许可证",
+    "num": 1267
+  },
+  {
+    "word": "fitting room",
+    "chinese": "试衣间",
+    "num": 1268
+  },
+  {
+    "word": "flavor fle",
+    "chinese": "情味风味",
+    "num": 1269
+  },
+  {
+    "word": "flow chart",
+    "chinese": "流程图",
+    "num": 1270
+  },
+  {
+    "word": "flue flu",
+    "chinese": "烟道暖气管",
+    "num": 1271
+  },
+  {
+    "word": "footprint",
+    "chinese": "足迹脚印",
+    "num": 1272
+  },
+  {
+    "word": "forest",
+    "chinese": "森林",
+    "num": 1273
+  },
+  {
+    "word": "foundation fa",
+    "chinese": "基础地基",
+    "num": 1274
+  },
+  {
+    "word": "frame fre",
+    "chinese": "框架结构",
+    "num": 1275
+  },
+  {
+    "word": "friendly frendli adj",
+    "chinese": "友好的亲切的",
+    "num": 1276
+  },
+  {
+    "word": "fruits fru",
+    "chinese": "水果成果收益复数",
+    "num": 1277
+  },
+  {
+    "word": "furs",
+    "chinese": "皮草毛皮",
+    "num": 1278
+  },
+  {
+    "word": "frequency fri",
+    "chinese": "频率频繁",
+    "num": 1279
+  },
+  {
+    "word": "fuel",
+    "chinese": "燃料",
+    "num": 1280
+  },
+  {
+    "word": "gate eit",
+    "chinese": "大门出入口",
+    "num": 1281
+  },
+  {
+    "word": "germ",
+    "chinese": "细菌",
+    "num": 1282
+  },
+  {
+    "word": "genetic origin",
+    "chinese": "遗传来源",
+    "num": 1283
+  },
+  {
+    "word": "genuine",
+    "chinese": "真实的真正的",
+    "num": 1284
+  },
+  {
+    "word": "genetically",
+    "chinese": "从遗传学角度从基因方面",
+    "num": 1285
+  },
+  {
+    "word": "geographical location",
+    "chinese": "地理位置",
+    "num": 1286
+  },
+  {
+    "word": "glove",
+    "chinese": "手套",
+    "num": 1287
+  },
+  {
+    "word": "glue glu",
+    "chinese": "胶",
+    "num": 1288
+  },
+  {
+    "word": "gift store",
+    "chinese": "礼品商店",
+    "num": 1289
+  },
+  {
+    "word": "golf",
+    "chinese": "高尔夫球运动",
+    "num": 1290
+  },
+  {
+    "word": "grocery",
+    "chinese": "食品杂货店",
+    "num": 1291
+  },
+  {
+    "word": "grammar",
+    "chinese": "语法",
+    "num": 1292
+  },
+  {
+    "word": "green ri",
+    "chinese": "绿色的青春的",
+    "num": 1293
+  },
+  {
+    "word": "group ru",
+    "chinese": "组团体",
+    "num": 1294
+  },
+  {
+    "word": "guidance",
+    "chinese": "指导",
+    "num": 1295
+  },
+  {
+    "word": "handout",
+    "chinese": "讲义",
+    "num": 1296
+  },
+  {
+    "word": "healthy diet",
+    "chinese": "健康饮食",
+    "num": 1297
+  },
+  {
+    "word": "heating hi",
+    "chinese": "加热供暖",
+    "num": 1298
+  },
+  {
+    "word": "helm helm",
+    "chinese": "舵",
+    "num": 1299
+  },
+  {
+    "word": "hibernation ha",
+    "chinese": "冬眠",
+    "num": 1300
+  },
+  {
+    "word": "high risk",
+    "chinese": "高风险",
+    "num": 1301
+  },
+  {
+    "word": "highway connection",
+    "chinese": "高速公路连接",
+    "num": 1302
+  },
+  {
+    "word": "hole",
+    "chinese": "洞孔",
+    "num": 1303
+  },
+  {
+    "word": "holiday resort",
+    "chinese": "度假胜地",
+    "num": 1304
+  },
+  {
+    "word": "hospitality industry",
+    "chinese": "酒店业服务业",
+    "num": 1305
+  },
+  {
+    "word": "humor hju",
+    "chinese": "幽默诙谐",
+    "num": 1306
+  },
+  {
+    "word": "hurricane",
+    "chinese": "飓风暴风",
+    "num": 1307
+  },
+  {
+    "word": "hypothesis ha",
+    "chinese": "假设",
+    "num": 1308
+  },
+  {
+    "word": "identification",
+    "chinese": "鉴定识别",
+    "num": 1309
+  },
+  {
+    "word": "identify",
+    "chinese": "确定鉴定",
+    "num": 1310
+  },
+  {
+    "word": "identity",
+    "chinese": "身份",
+    "num": 1311
+  },
+  {
+    "word": "impact",
+    "chinese": "影响效果",
+    "num": 1312
+  },
+  {
+    "word": "immediately",
+    "chinese": "立即立刻",
+    "num": 1313
+  },
+  {
+    "word": "immune system",
+    "chinese": "免疫系统",
+    "num": 1314
+  },
+  {
+    "word": "impatience",
+    "chinese": "急躁无耐心",
+    "num": 1315
+  },
+  {
+    "word": "implant",
+    "chinese": "种植灌输",
+    "num": 1316
+  },
+  {
+    "word": "import",
+    "chinese": "进口",
+    "num": 1317
+  },
+  {
+    "word": "improve",
+    "chinese": "改善增进",
+    "num": 1318
+  },
+  {
+    "word": "improvement",
+    "chinese": "改进改善",
+    "num": 1319
+  },
+  {
+    "word": "inaccurate",
+    "chinese": "错误的",
+    "num": 1320
+  },
+  {
+    "word": "indicate",
+    "chinese": "表明指出",
+    "num": 1321
+  },
+  {
+    "word": "inefficient",
+    "chinese": "无效率的效率低的",
+    "num": 1322
+  },
+  {
+    "word": "infection",
+    "chinese": "感染传染",
+    "num": 1323
+  },
+  {
+    "word": "informal",
+    "chinese": "非正式的随便的",
+    "num": 1324
+  },
+  {
+    "word": "infrastructure",
+    "chinese": "基础设施",
+    "num": 1325
+  },
+  {
+    "word": "initial",
+    "chinese": "最初的字首的",
+    "num": 1326
+  },
+  {
+    "word": "innovator",
+    "chinese": "改革者创新者",
+    "num": 1327
+  },
+  {
+    "word": "insecticide",
+    "chinese": "杀虫剂",
+    "num": 1328
+  },
+  {
+    "word": "insect",
+    "chinese": "昆虫",
+    "num": 1329
+  },
+  {
+    "word": "inspection",
+    "chinese": "视察检查",
+    "num": 1330
+  },
+  {
+    "word": "inspector",
+    "chinese": "检查员巡视员",
+    "num": 1331
+  },
+  {
+    "word": "install",
+    "chinese": "安装任命",
+    "num": 1332
+  },
+  {
+    "word": "institution",
+    "chinese": "制度建立",
+    "num": 1333
+  },
+  {
+    "word": "instruction",
+    "chinese": "指令命令",
+    "num": 1334
+  },
+  {
+    "word": "instructor",
+    "chinese": "教员指导者",
+    "num": 1335
+  },
+  {
+    "word": "insufficient",
+    "chinese": "不足的不充足的",
+    "num": 1336
+  },
+  {
+    "word": "integral",
+    "chinese": "完整的整体的",
+    "num": 1337
+  },
+  {
+    "word": "intense",
+    "chinese": "强烈的紧张的",
+    "num": 1338
+  },
+  {
+    "word": "interior",
+    "chinese": "内部本质",
+    "num": 1339
+  },
+  {
+    "word": "internship",
+    "chinese": "实习期",
+    "num": 1340
+  },
+  {
+    "word": "interruption",
+    "chinese": "中断干扰",
+    "num": 1341
+  },
+  {
+    "word": "irrigation",
+    "chinese": "灌溉",
+    "num": 1342
+  },
+  {
+    "word": "jewelry",
+    "chinese": "珠宝",
+    "num": 1343
+  },
+  {
+    "word": "job-seeker",
+    "chinese": "求职者",
+    "num": 1344
+  },
+  {
+    "word": "journalist",
+    "chinese": "新闻工作者",
+    "num": 1345
+  },
+  {
+    "word": "kangaroo",
+    "chinese": "袋鼠",
+    "num": 1346
+  },
+  {
+    "word": "kindness ka",
+    "chinese": "仁慈好意",
+    "num": 1347
+  },
+  {
+    "word": "knife na",
+    "chinese": "刀匕首",
+    "num": 1348
+  },
+  {
+    "word": "knowledge",
+    "chinese": "知识",
+    "num": 1349
+  },
+  {
+    "word": "label le",
+    "chinese": "标签",
+    "num": 1350
+  },
+  {
+    "word": "labor le",
+    "chinese": "劳动工作",
+    "num": 1351
+  },
+  {
+    "word": "ladder",
+    "chinese": "阶梯",
+    "num": 1352
+  },
+  {
+    "word": "land resources",
+    "chinese": "土地资源",
+    "num": 1353
+  },
+  {
+    "word": "landlady",
+    "chinese": "女房东",
+    "num": 1354
+  },
+  {
+    "word": "lane le",
+    "chinese": "小巷航线车道",
+    "num": 1355
+  },
+  {
+    "word": "laptop",
+    "chinese": "笔记本电脑",
+    "num": 1356
+  },
+  {
+    "word": "lateral-line",
+    "chinese": "支线",
+    "num": 1357
+  },
+  {
+    "word": "lawn",
+    "chinese": "草地草坪",
+    "num": 1358
+  },
+  {
+    "word": "layer le",
+    "chinese": "层层次",
+    "num": 1359
+  },
+  {
+    "word": "lawyer",
+    "chinese": "律师",
+    "num": 1360
+  },
+  {
+    "word": "layout le",
+    "chinese": "布局设计",
+    "num": 1361
+  },
+  {
+    "word": "lead li",
+    "chinese": "领导",
+    "num": 1362
+  },
+  {
+    "word": "leaflet li",
+    "chinese": "传单",
+    "num": 1363
+  },
+  {
+    "word": "learning",
+    "chinese": "学习学问",
+    "num": 1364
+  },
+  {
+    "word": "leisure le",
+    "chinese": "闲暇空闲",
+    "num": 1365
+  },
+  {
+    "word": "length le",
+    "chinese": "长度",
+    "num": 1366
+  },
+  {
+    "word": "liable la",
+    "chinese": "有责任的有义务的",
+    "num": 1367
+  },
+  {
+    "word": "library la",
+    "chinese": "图书馆",
+    "num": 1368
+  },
+  {
+    "word": "lifestyle la",
+    "chinese": "生活方式",
+    "num": 1369
+  },
+  {
+    "word": "line lain",
+    "chinese": "路线航线",
+    "num": 1370
+  },
+  {
+    "word": "linguistic",
+    "chinese": "语言的语言学的",
+    "num": 1371
+  },
+  {
+    "word": "locker room",
+    "chinese": "衣帽间更衣室",
+    "num": 1372
+  },
+  {
+    "word": "lounge laund",
+    "chinese": "休息室",
+    "num": 1373
+  },
+  {
+    "word": "nocturnal",
+    "chinese": "夜的",
+    "num": 1374
+  },
+  {
+    "word": "magazine",
+    "chinese": "杂志",
+    "num": 1375
+  },
+  {
+    "word": "magnet",
+    "chinese": "磁铁",
+    "num": 1376
+  },
+  {
+    "word": "maid me",
+    "chinese": "女仆",
+    "num": 1377
+  },
+  {
+    "word": "main mein adj",
+    "chinese": "主要的",
+    "num": 1378
+  },
+  {
+    "word": "manageable",
+    "chinese": "易管理的易控制的",
+    "num": 1379
+  },
+  {
+    "word": "me",
+    "chinese": "人造的人工的",
+    "num": 1380
+  },
+  {
+    "word": "manufacture",
+    "chinese": "制造产品",
+    "num": 1381
+  },
+  {
+    "word": "map",
+    "chinese": "地图",
+    "num": 1382
+  },
+  {
+    "word": "marathon",
+    "chinese": "马拉松赛跑",
+    "num": 1383
+  },
+  {
+    "word": "marine",
+    "chinese": "海的海生的海产的",
+    "num": 1384
+  },
+  {
+    "word": "market",
+    "chinese": "市场",
+    "num": 1385
+  },
+  {
+    "word": "measurable me",
+    "chinese": "可测的",
+    "num": 1386
+  },
+  {
+    "word": "measurement me",
+    "chinese": "测",
+    "num": 1387
+  },
+  {
+    "word": "mechanism mek",
+    "chinese": "机制原理",
+    "num": 1388
+  },
+  {
+    "word": "medical report",
+    "chinese": "检查报告书",
+    "num": 1389
+  },
+  {
+    "word": "medicine medsn",
+    "chinese": "药医学",
+    "num": 1390
+  },
+  {
+    "word": "medication med",
+    "chinese": "药物药物治疗",
+    "num": 1391
+  },
+  {
+    "word": "memorable mem",
+    "chinese": "显著的难忘的",
+    "num": 1392
+  },
+  {
+    "word": "mentor men",
+    "chinese": "指导者",
+    "num": 1393
+  },
+  {
+    "word": "merchandiser",
+    "chinese": "商人",
+    "num": 1394
+  },
+  {
+    "word": "methodology me",
+    "chinese": "方法学方法论",
+    "num": 1395
+  },
+  {
+    "word": "microwave ma",
+    "chinese": "微波",
+    "num": 1396
+  },
+  {
+    "word": "mineral",
+    "chinese": "矿物",
+    "num": 1397
+  },
+  {
+    "word": "minivan",
+    "chinese": "小型货车",
+    "num": 1398
+  },
+  {
+    "word": "mining ma",
+    "chinese": "矿业采矿",
+    "num": 1399
+  },
+  {
+    "word": "mixture",
+    "chinese": "混合混合物",
+    "num": 1400
+  },
+  {
+    "word": "modify",
+    "chinese": "修改修饰",
+    "num": 1401
+  },
+  {
+    "word": "moderate",
+    "chinese": "稳健的温和的",
+    "num": 1402
+  },
+  {
+    "word": "monitor",
+    "chinese": "监视器监听器",
+    "num": 1403
+  },
+  {
+    "word": "month",
+    "chinese": "月一个月的时间",
+    "num": 1404
+  },
+  {
+    "word": "mothers",
+    "chinese": "母亲复数",
+    "num": 1405
+  },
+  {
+    "word": "movement mu",
+    "chinese": "运动",
+    "num": 1406
+  },
+  {
+    "word": "morality",
+    "chinese": "道德品行",
+    "num": 1407
+  },
+  {
+    "word": "multiple task",
+    "chinese": "多任务",
+    "num": 1408
+  },
+  {
+    "word": "museum mju zi",
+    "chinese": "博物馆",
+    "num": 1409
+  },
+  {
+    "word": "music festival",
+    "chinese": "音乐节",
+    "num": 1410
+  },
+  {
+    "word": "musician mju",
+    "chinese": "音乐家",
+    "num": 1411
+  },
+  {
+    "word": "myth",
+    "chinese": "神话虚构的事",
+    "num": 1412
+  },
+  {
+    "word": "navigate",
+    "chinese": "航行导航",
+    "num": 1413
+  },
+  {
+    "word": "necessary nes",
+    "chinese": "必要的必需的",
+    "num": 1414
+  },
+  {
+    "word": "nutrient nju",
+    "chinese": "营养物滋养物",
+    "num": 1415
+  },
+  {
+    "word": "newly-invented",
+    "chinese": "新发明的",
+    "num": 1416
+  },
+  {
+    "word": "narrow",
+    "chinese": "窄的有限的",
+    "num": 1417
+  },
+  {
+    "word": "nesting nest",
+    "chinese": "筑巢",
+    "num": 1418
+  },
+  {
+    "word": "novel",
+    "chinese": "小说新奇的",
+    "num": 1419
+  },
+  {
+    "word": "nuts",
+    "chinese": "坚果",
+    "num": 1420
+  },
+  {
+    "word": "nutrition nju",
+    "chinese": "营养营养学",
+    "num": 1421
+  },
+  {
+    "word": "nylon nail",
+    "chinese": "尼龙锦纶",
+    "num": 1422
+  },
+  {
+    "word": "objects",
+    "chinese": "物体",
+    "num": 1423
+  },
+  {
+    "word": "obligation",
+    "chinese": "义务职责",
+    "num": 1424
+  },
+  {
+    "word": "occasion",
+    "chinese": "时机机会",
+    "num": 1425
+  },
+  {
+    "word": "occupation",
+    "chinese": "职业占有",
+    "num": 1426
+  },
+  {
+    "word": "official agency",
+    "chinese": "官方机构",
+    "num": 1427
+  },
+  {
+    "word": "oil",
+    "chinese": "油",
+    "num": 1428
+  },
+  {
+    "word": "olive oil",
+    "chinese": "橄榄油",
+    "num": 1429
+  },
+  {
+    "word": "omit",
+    "chinese": "省略遗漏",
+    "num": 1430
+  },
+  {
+    "word": "open-answer",
+    "chinese": "开放性问题",
+    "num": 1431
+  },
+  {
+    "word": "open-ended",
+    "chinese": "开放式的无限制的",
+    "num": 1432
+  },
+  {
+    "word": "operator",
+    "chinese": "经营者操作员",
+    "num": 1433
+  },
+  {
+    "word": "opportunity",
+    "chinese": "时机机会",
+    "num": 1434
+  },
+  {
+    "word": "opposite",
+    "chinese": "相反的对面的",
+    "num": 1435
+  },
+  {
+    "word": "opposition",
+    "chinese": "反对反对派",
+    "num": 1436
+  },
+  {
+    "word": "option",
+    "chinese": "选项选择权",
+    "num": 1437
+  },
+  {
+    "word": "oral test",
+    "chinese": "口试",
+    "num": 1438
+  },
+  {
+    "word": "orange",
+    "chinese": "橙柑橘",
+    "num": 1439
+  },
+  {
+    "word": "order form",
+    "chinese": "定货单",
+    "num": 1440
+  },
+  {
+    "word": "original",
+    "chinese": "原件原作",
+    "num": 1441
+  },
+  {
+    "word": "originality",
+    "chinese": "创意创性创造力",
+    "num": 1442
+  },
+  {
+    "word": "ornament",
+    "chinese": "装饰",
+    "num": 1443
+  },
+  {
+    "word": "outdoor",
+    "chinese": "户外的露天的",
+    "num": 1444
+  },
+  {
+    "word": "oven",
+    "chinese": "炉灶烤炉烤箱",
+    "num": 1445
+  },
+  {
+    "word": "overestimate",
+    "chinese": "估计过高评价过高",
+    "num": 1446
+  },
+  {
+    "word": "paper peip",
+    "chinese": "纸论文",
+    "num": 1447
+  },
+  {
+    "word": "parasite",
+    "chinese": "寄生虫",
+    "num": 1448
+  },
+  {
+    "word": "park pa",
+    "chinese": "公园",
+    "num": 1449
+  },
+  {
+    "word": "patience pe",
+    "chinese": "耐性耐心",
+    "num": 1450
+  },
+  {
+    "word": "parliament",
+    "chinese": "议会国会",
+    "num": 1451
+  },
+  {
+    "word": "participants",
+    "chinese": "参与者",
+    "num": 1452
+  },
+  {
+    "word": "participate",
+    "chinese": "参与参加",
+    "num": 1453
+  },
+  {
+    "word": "partner",
+    "chinese": "伙伴合伙人",
+    "num": 1454
+  },
+  {
+    "word": "path",
+    "chinese": "道路小路",
+    "num": 1455
+  },
+  {
+    "word": "password",
+    "chinese": "密码口令",
+    "num": 1456
+  },
+  {
+    "word": "pedal ped",
+    "chinese": "踏板",
+    "num": 1457
+  },
+  {
+    "word": "percentage",
+    "chinese": "百分比",
+    "num": 1458
+  },
+  {
+    "word": "permission",
+    "chinese": "允许许可",
+    "num": 1459
+  },
+  {
+    "word": "permit",
+    "chinese": "许可允许",
+    "num": 1460
+  },
+  {
+    "word": "personnel",
+    "chinese": "人事部门",
+    "num": 1461
+  },
+  {
+    "word": "perspective",
+    "chinese": "观点远景",
+    "num": 1462
+  },
+  {
+    "word": "persuade",
+    "chinese": "说服劝说",
+    "num": 1463
+  },
+  {
+    "word": "phonebook",
+    "chinese": "电话簿",
+    "num": 1464
+  },
+  {
+    "word": "photograph",
+    "chinese": "照片相片",
+    "num": 1465
+  },
+  {
+    "word": "photography",
+    "chinese": "摄影",
+    "num": 1466
+  },
+  {
+    "word": "pilot pa",
+    "chinese": "飞行员",
+    "num": 1467
+  },
+  {
+    "word": "pine pa",
+    "chinese": "松树",
+    "num": 1468
+  },
+  {
+    "word": "place pleis",
+    "chinese": "地方",
+    "num": 1469
+  },
+  {
+    "word": "plants",
+    "chinese": "植植物",
+    "num": 1470
+  },
+  {
+    "word": "poet",
+    "chinese": "诗人",
+    "num": 1471
+  },
+  {
+    "word": "pipe pa",
+    "chinese": "管烟斗",
+    "num": 1472
+  },
+  {
+    "word": "poor planning",
+    "chinese": "低劣的计划",
+    "num": 1473
+  },
+  {
+    "word": "port",
+    "chinese": "港口口岸",
+    "num": 1474
+  },
+  {
+    "word": "portion",
+    "chinese": "部分一份",
+    "num": 1475
+  },
+  {
+    "word": "portray",
+    "chinese": "描绘扮演",
+    "num": 1476
+  },
+  {
+    "word": "portrait",
+    "chinese": "肖像",
+    "num": 1477
+  },
+  {
+    "word": "position",
+    "chinese": "位置职位",
+    "num": 1478
+  },
+  {
+    "word": "positive",
+    "chinese": "积极的",
+    "num": 1479
+  },
+  {
+    "word": "potato",
+    "chinese": "土豆",
+    "num": 1480
+  },
+  {
+    "word": "powder pa",
+    "chinese": "粉粉末",
+    "num": 1481
+  },
+  {
+    "word": "praise pre",
+    "chinese": "赞美歌颂",
+    "num": 1482
+  },
+  {
+    "word": "prepare",
+    "chinese": "准备使适合",
+    "num": 1483
+  },
+  {
+    "word": "presentation prez",
+    "chinese": "展示描述",
+    "num": 1484
+  },
+  {
+    "word": "previous pri",
+    "chinese": "以前的早先的",
+    "num": 1485
+  },
+  {
+    "word": "prickle",
+    "chinese": "刺刺痛植物的皮刺",
+    "num": 1486
+  },
+  {
+    "word": "principle",
+    "chinese": "原理原则主义",
+    "num": 1487
+  },
+  {
+    "word": "privacy pra",
+    "chinese": "隐私秘密",
+    "num": 1488
+  },
+  {
+    "word": "proactive",
+    "chinese": "积极主动的",
+    "num": 1489
+  },
+  {
+    "word": "produce",
+    "chinese": "生产引起",
+    "num": 1490
+  },
+  {
+    "word": "producer",
+    "chinese": "制作人制片人",
+    "num": 1491
+  },
+  {
+    "word": "profit",
+    "chinese": "利润利益",
+    "num": 1492
+  },
+  {
+    "word": "proof pru",
+    "chinese": "证明证据",
+    "num": 1493
+  },
+  {
+    "word": "property",
+    "chinese": "性质性能",
+    "num": 1494
+  },
+  {
+    "word": "protein",
+    "chinese": "蛋白质",
+    "num": 1495
+  },
+  {
+    "word": "psychology sa",
+    "chinese": "心理学",
+    "num": 1496
+  },
+  {
+    "word": "pump",
+    "chinese": "泵抽水",
+    "num": 1497
+  },
+  {
+    "word": "purchase",
+    "chinese": "购买赢得",
+    "num": 1498
+  },
+  {
+    "word": "publishing industry",
+    "chinese": "出版业",
+    "num": 1499
+  },
+  {
+    "word": "purpose",
+    "chinese": "目的用途",
+    "num": 1500
+  },
+  {
+    "word": "questionnaire kwest",
+    "chinese": "问卷调查表",
+    "num": 1501
+  },
+  {
+    "word": "rack",
+    "chinese": "架子齿条",
+    "num": 1502
+  },
+  {
+    "word": "radar re",
+    "chinese": "雷达",
+    "num": 1503
+  },
+  {
+    "word": "radical",
+    "chinese": "激进的根本的",
+    "num": 1504
+  },
+  {
+    "word": "rain rein",
+    "chinese": "雨",
+    "num": 1505
+  },
+  {
+    "word": "rainfall reinf",
+    "chinese": "降雨降雨",
+    "num": 1506
+  },
+  {
+    "word": "rare re",
+    "chinese": "稀有的稀薄的",
+    "num": 1507
+  },
+  {
+    "word": "rats",
+    "chinese": "卑鄙之人",
+    "num": 1508
+  },
+  {
+    "word": "realistic",
+    "chinese": "现实的",
+    "num": 1509
+  },
+  {
+    "word": "reasons ri",
+    "chinese": "原因推理",
+    "num": 1510
+  },
+  {
+    "word": "rebranding",
+    "chinese": "品牌再造",
+    "num": 1511
+  },
+  {
+    "word": "receiver",
+    "chinese": "接收器接受者",
+    "num": 1512
+  },
+  {
+    "word": "recipient",
+    "chinese": "容器接受者",
+    "num": 1513
+  },
+  {
+    "word": "recreation rekr",
+    "chinese": "娱乐消遣",
+    "num": 1514
+  },
+  {
+    "word": "recruit",
+    "chinese": "招聘新兵",
+    "num": 1515
+  },
+  {
+    "word": "recycle ri sa",
+    "chinese": "使再循环",
+    "num": 1516
+  },
+  {
+    "word": "reduce",
+    "chinese": "减少降低",
+    "num": 1517
+  },
+  {
+    "word": "referee ref",
+    "chinese": "介绍人",
+    "num": 1518
+  },
+  {
+    "word": "references ref",
+    "chinese": "推荐信的复数",
+    "num": 1519
+  },
+  {
+    "word": "refuse",
+    "chinese": "拒绝不愿",
+    "num": 1520
+  },
+  {
+    "word": "regard",
+    "chinese": "注意尊",
+    "num": 1521
+  },
+  {
+    "word": "register red",
+    "chinese": "登记注册",
+    "num": 1522
+  },
+  {
+    "word": "reject ri",
+    "chinese": "拒绝排斥",
+    "num": 1523
+  },
+  {
+    "word": "relations",
+    "chinese": "关系交往事务",
+    "num": 1524
+  },
+  {
+    "word": "reliance",
+    "chinese": "信赖信心",
+    "num": 1525
+  },
+  {
+    "word": "religion ri lid",
+    "chinese": "宗教宗教信仰",
+    "num": 1526
+  },
+  {
+    "word": "repetitive",
+    "chinese": "复的",
+    "num": 1527
+  },
+  {
+    "word": "resident rez",
+    "chinese": "居住的居民",
+    "num": 1528
+  },
+  {
+    "word": "respondent",
+    "chinese": "回答的应答的",
+    "num": 1529
+  },
+  {
+    "word": "restrict",
+    "chinese": "限制约束",
+    "num": 1530
+  },
+  {
+    "word": "rent rent",
+    "chinese": "租金",
+    "num": 1531
+  },
+  {
+    "word": "resume",
+    "chinese": "摘要",
+    "num": 1532
+  },
+  {
+    "word": "retire",
+    "chinese": "退休撤退",
+    "num": 1533
+  },
+  {
+    "word": "retain",
+    "chinese": "保持",
+    "num": 1534
+  },
+  {
+    "word": "roam",
+    "chinese": "漫步漫游",
+    "num": 1535
+  },
+  {
+    "word": "romantic",
+    "chinese": "浪漫的多情的",
+    "num": 1536
+  },
+  {
+    "word": "rooftop",
+    "chinese": "屋顶",
+    "num": 1537
+  },
+  {
+    "word": "rope",
+    "chinese": "绳绳索",
+    "num": 1538
+  },
+  {
+    "word": "rumor ru",
+    "chinese": "谣言传闻",
+    "num": 1539
+  },
+  {
+    "word": "safety regulation",
+    "chinese": "安全规则",
+    "num": 1540
+  },
+  {
+    "word": "saliva",
+    "chinese": "唾液",
+    "num": 1541
+  },
+  {
+    "word": "sandwich",
+    "chinese": "三明治",
+    "num": 1542
+  },
+  {
+    "word": "sample",
+    "chinese": "样品",
+    "num": 1543
+  },
+  {
+    "word": "second sek",
+    "chinese": "第二",
+    "num": 1544
+  },
+  {
+    "word": "science sai",
+    "chinese": "科学技术",
+    "num": 1545
+  },
+  {
+    "word": "sculpture",
+    "chinese": "雕塑雕刻",
+    "num": 1546
+  },
+  {
+    "word": "seal sil",
+    "chinese": "密封盖章",
+    "num": 1547
+  },
+  {
+    "word": "seasonal si",
+    "chinese": "季节的",
+    "num": 1548
+  },
+  {
+    "word": "seaweed si wi",
+    "chinese": "海藻海草",
+    "num": 1549
+  },
+  {
+    "word": "second hand",
+    "chinese": "中间人",
+    "num": 1550
+  },
+  {
+    "word": "selection",
+    "chinese": "选择挑选",
+    "num": 1551
+  },
+  {
+    "word": "self-employment",
+    "chinese": "个体经营",
+    "num": 1552
+  },
+  {
+    "word": "seminar sem",
+    "chinese": "讨论会",
+    "num": 1553
+  },
+  {
+    "word": "sensitive sens",
+    "chinese": "敏感的感觉的",
+    "num": 1554
+  },
+  {
+    "word": "sentence sent",
+    "chinese": "句子",
+    "num": 1555
+  },
+  {
+    "word": "senior si",
+    "chinese": "高级的年长的",
+    "num": 1556
+  },
+  {
+    "word": "eptember sep temb",
+    "chinese": "九月",
+    "num": 1557
+  },
+  {
+    "word": "session se",
+    "chinese": "会议",
+    "num": 1558
+  },
+  {
+    "word": "set meal",
+    "chinese": "套餐",
+    "num": 1559
+  },
+  {
+    "word": "setoff set",
+    "chinese": "动身装饰",
+    "num": 1560
+  },
+  {
+    "word": "shade",
+    "chinese": "树荫阴影",
+    "num": 1561
+  },
+  {
+    "word": "shadow",
+    "chinese": "阴影影子",
+    "num": 1562
+  },
+  {
+    "word": "sight sait",
+    "chinese": "视力景象",
+    "num": 1563
+  },
+  {
+    "word": "silver coin",
+    "chinese": "银币",
+    "num": 1564
+  },
+  {
+    "word": "similarity",
+    "chinese": "类似相似点",
+    "num": 1565
+  },
+  {
+    "word": "simplify",
+    "chinese": "简化",
+    "num": 1566
+  },
+  {
+    "word": "singing",
+    "chinese": "歌唱歌声",
+    "num": 1567
+  },
+  {
+    "word": "slope",
+    "chinese": "斜坡",
+    "num": 1568
+  },
+  {
+    "word": "snacks",
+    "chinese": "小吃快餐",
+    "num": 1569
+  },
+  {
+    "word": "snowboarding",
+    "chinese": "滑板滑雪",
+    "num": 1570
+  },
+  {
+    "word": "smoother",
+    "chinese": "路面平整机弄平的人",
+    "num": 1571
+  },
+  {
+    "word": "soap",
+    "chinese": "肥皂",
+    "num": 1572
+  },
+  {
+    "word": "social interactions",
+    "chinese": "社会互动",
+    "num": 1573
+  },
+  {
+    "word": "socialize",
+    "chinese": "使社会化社交",
+    "num": 1574
+  },
+  {
+    "word": "sociable",
+    "chinese": "社交的好交际的",
+    "num": 1575
+  },
+  {
+    "word": "solar panel",
+    "chinese": "太阳电池板",
+    "num": 1576
+  },
+  {
+    "word": "solar power",
+    "chinese": "太阳能太阳能动力",
+    "num": 1577
+  },
+  {
+    "word": "specialist spe",
+    "chinese": "专家",
+    "num": 1578
+  },
+  {
+    "word": "specialty spe",
+    "chinese": "专业专长",
+    "num": 1579
+  },
+  {
+    "word": "speech spi",
+    "chinese": "演讲讲话",
+    "num": 1580
+  },
+  {
+    "word": "spicy spa",
+    "chinese": "辛辣的香的",
+    "num": 1581
+  },
+  {
+    "word": "spider spa",
+    "chinese": "蜘蛛",
+    "num": 1582
+  },
+  {
+    "word": "spines spa",
+    "chinese": "体刺的复数",
+    "num": 1583
+  },
+  {
+    "word": "sponsor",
+    "chinese": "赞助者主办者",
+    "num": 1584
+  },
+  {
+    "word": "sport facility",
+    "chinese": "体育设施",
+    "num": 1585
+  },
+  {
+    "word": "sportsman",
+    "chinese": "运动员运动家",
+    "num": 1586
+  },
+  {
+    "word": "spray spre",
+    "chinese": "喷雾喷雾剂",
+    "num": 1587
+  },
+  {
+    "word": "squash court",
+    "chinese": "壁球场壁球室",
+    "num": 1588
+  },
+  {
+    "word": "stabilize ste",
+    "chinese": "使稳固使安定",
+    "num": 1589
+  },
+  {
+    "word": "stadium ste",
+    "chinese": "体育场",
+    "num": 1590
+  },
+  {
+    "word": "state ste",
+    "chinese": "国家州",
+    "num": 1591
+  },
+  {
+    "word": "staircase ste",
+    "chinese": "楼梯",
+    "num": 1592
+  },
+  {
+    "word": "steam engine",
+    "chinese": "蒸汽机",
+    "num": 1593
+  },
+  {
+    "word": "sticky",
+    "chinese": "粘的",
+    "num": 1594
+  },
+  {
+    "word": "stone",
+    "chinese": "石头",
+    "num": 1595
+  },
+  {
+    "word": "steer",
+    "chinese": "驾驶船汽车等行驶操",
+    "num": 1596
+  },
+  {
+    "word": "storage",
+    "chinese": "存储仓库",
+    "num": 1597
+  },
+  {
+    "word": "storeroom",
+    "chinese": "库房储藏室",
+    "num": 1598
+  },
+  {
+    "word": "straightforward stre",
+    "chinese": "简单的坦率的",
+    "num": 1599
+  },
+  {
+    "word": "strap",
+    "chinese": "带子",
+    "num": 1600
+  },
+  {
+    "word": "strategy",
+    "chinese": "战略策略",
+    "num": 1601
+  },
+  {
+    "word": "strict",
+    "chinese": "严格的绝对的",
+    "num": 1602
+  },
+  {
+    "word": "submission",
+    "chinese": "提交物",
+    "num": 1603
+  },
+  {
+    "word": "summary",
+    "chinese": "总结概要",
+    "num": 1604
+  },
+  {
+    "word": "sunken",
+    "chinese": "沉没的",
+    "num": 1605
+  },
+  {
+    "word": "sunscream",
+    "chinese": "防晒霜",
+    "num": 1606
+  },
+  {
+    "word": "superficial su",
+    "chinese": "表面的肤浅的",
+    "num": 1607
+  },
+  {
+    "word": "supplementary",
+    "chinese": "补充的",
+    "num": 1608
+  },
+  {
+    "word": "supplier",
+    "chinese": "供应厂商",
+    "num": 1609
+  },
+  {
+    "word": "survey",
+    "chinese": "调查测",
+    "num": 1610
+  },
+  {
+    "word": "survival rate",
+    "chinese": "存活率",
+    "num": 1611
+  },
+  {
+    "word": "suitable sju",
+    "chinese": "适当的相配的",
+    "num": 1612
+  },
+  {
+    "word": "sweet swi",
+    "chinese": "甜的悦耳的",
+    "num": 1613
+  },
+  {
+    "word": "switch off",
+    "chinese": "关闭",
+    "num": 1614
+  },
+  {
+    "word": "symbol",
+    "chinese": "象征符号",
+    "num": 1615
+  },
+  {
+    "word": "symbolism",
+    "chinese": "象征象征主义",
+    "num": 1616
+  },
+  {
+    "word": "tears",
+    "chinese": "眼泪",
+    "num": 1617
+  },
+  {
+    "word": "teenager ti ne",
+    "chinese": "青少年",
+    "num": 1618
+  },
+  {
+    "word": "technical error",
+    "chinese": "技术误差",
+    "num": 1619
+  },
+  {
+    "word": "television tel",
+    "chinese": "电视电视机",
+    "num": 1620
+  },
+  {
+    "word": "tenant ten",
+    "chinese": "承租人房客",
+    "num": 1621
+  },
+  {
+    "word": "tennis tenis",
+    "chinese": "网球",
+    "num": 1622
+  },
+  {
+    "word": "tent tent",
+    "chinese": "帐篷住处",
+    "num": 1623
+  },
+  {
+    "word": "testing testi",
+    "chinese": "试验测试",
+    "num": 1624
+  },
+  {
+    "word": "textile industry",
+    "chinese": "纺织工业",
+    "num": 1625
+  },
+  {
+    "word": "theoretical base",
+    "chinese": "理论基础",
+    "num": 1626
+  },
+  {
+    "word": "thrust",
+    "chinese": "推力刺",
+    "num": 1627
+  },
+  {
+    "word": "therapy er",
+    "chinese": "治疗疗法",
+    "num": 1628
+  },
+  {
+    "word": "hursday",
+    "chinese": "星期四",
+    "num": 1629
+  },
+  {
+    "word": "ticket",
+    "chinese": "票入场券",
+    "num": 1630
+  },
+  {
+    "word": "tighten ta",
+    "chinese": "变紧使变紧",
+    "num": 1631
+  },
+  {
+    "word": "time consuming adj",
+    "chinese": "耗费时间的",
+    "num": 1632
+  },
+  {
+    "word": "toilet",
+    "chinese": "厕所",
+    "num": 1633
+  },
+  {
+    "word": "top",
+    "chinese": "顶端表面",
+    "num": 1634
+  },
+  {
+    "word": "tortoise",
+    "chinese": "龟",
+    "num": 1635
+  },
+  {
+    "word": "tour guide",
+    "chinese": "导游人员",
+    "num": 1636
+  },
+  {
+    "word": "tourist",
+    "chinese": "旅行者",
+    "num": 1637
+  },
+  {
+    "word": "track",
+    "chinese": "轨道足迹",
+    "num": 1638
+  },
+  {
+    "word": "traditional",
+    "chinese": "传统的惯例的",
+    "num": 1639
+  },
+  {
+    "word": "traffic noise",
+    "chinese": "交通噪音",
+    "num": 1640
+  },
+  {
+    "word": "transaction",
+    "chinese": "交易事务",
+    "num": 1641
+  },
+  {
+    "word": "transit",
+    "chinese": "运输经过运送",
+    "num": 1642
+  },
+  {
+    "word": "transportation",
+    "chinese": "运输运输系统",
+    "num": 1643
+  },
+  {
+    "word": "trash and recycling",
+    "chinese": "垃圾和回收",
+    "num": 1644
+  },
+  {
+    "word": "tree tri",
+    "chinese": "树",
+    "num": 1645
+  },
+  {
+    "word": "trend trend",
+    "chinese": "趋势倾向",
+    "num": 1646
+  },
+  {
+    "word": "triangle tra",
+    "chinese": "三角形",
+    "num": 1647
+  },
+  {
+    "word": "trimming",
+    "chinese": "整理装饰品",
+    "num": 1648
+  },
+  {
+    "word": "tropical",
+    "chinese": "热带的热情的",
+    "num": 1649
+  },
+  {
+    "word": "trumpet",
+    "chinese": "喇叭",
+    "num": 1650
+  },
+  {
+    "word": "trust",
+    "chinese": "信任信赖",
+    "num": 1651
+  },
+  {
+    "word": "tuition tju",
+    "chinese": "学费",
+    "num": 1652
+  },
+  {
+    "word": "tuna tju",
+    "chinese": "金枪鱼",
+    "num": 1653
+  },
+  {
+    "word": "turtle",
+    "chinese": "乌龟",
+    "num": 1654
+  },
+  {
+    "word": "tutorial class",
+    "chinese": "辅导班",
+    "num": 1655
+  },
+  {
+    "word": "twilight twa",
+    "chinese": "黄昏",
+    "num": 1656
+  },
+  {
+    "word": "unattractive",
+    "chinese": "不吸引人注意的",
+    "num": 1657
+  },
+  {
+    "word": "unanswered question",
+    "chinese": "悬而未决的问题",
+    "num": 1658
+  },
+  {
+    "word": "unapproachable",
+    "chinese": "不能接近的",
+    "num": 1659
+  },
+  {
+    "word": "unbalanced",
+    "chinese": "不平衡的错乱的",
+    "num": 1660
+  },
+  {
+    "word": "unbiased",
+    "chinese": "公正的无偏见的",
+    "num": 1661
+  },
+  {
+    "word": "uncle",
+    "chinese": "叔叔伯父",
+    "num": 1662
+  },
+  {
+    "word": "uncontrolled",
+    "chinese": "不受控制的",
+    "num": 1663
+  },
+  {
+    "word": "underneath",
+    "chinese": "在的下面",
+    "num": 1664
+  },
+  {
+    "word": "unemployed",
+    "chinese": "失业的未被利用的",
+    "num": 1665
+  },
+  {
+    "word": "unexpected",
+    "chinese": "意外的想不到的",
+    "num": 1666
+  },
+  {
+    "word": "unique ju ni",
+    "chinese": "特的",
+    "num": 1667
+  },
+  {
+    "word": "unreliable",
+    "chinese": "不可靠的",
+    "num": 1668
+  },
+  {
+    "word": "untruthful",
+    "chinese": "不真实的",
+    "num": 1669
+  },
+  {
+    "word": "veil ve",
+    "chinese": "面纱面罩",
+    "num": 1670
+  },
+  {
+    "word": "vehicles vi",
+    "chinese": "交通工具车辆",
+    "num": 1671
+  },
+  {
+    "word": "vegetation ved",
+    "chinese": "植被植物",
+    "num": 1672
+  },
+  {
+    "word": "vending machine",
+    "chinese": "自动贩卖机",
+    "num": 1673
+  },
+  {
+    "word": "ventilation vent",
+    "chinese": "通风设备",
+    "num": 1674
+  },
+  {
+    "word": "venue",
+    "chinese": "场地",
+    "num": 1675
+  },
+  {
+    "word": "vest vest",
+    "chinese": "背心汗衫",
+    "num": 1676
+  },
+  {
+    "word": "vetting vet",
+    "chinese": "审查审核",
+    "num": 1677
+  },
+  {
+    "word": "virus vair",
+    "chinese": "病毒",
+    "num": 1678
+  },
+  {
+    "word": "visual",
+    "chinese": "视觉的视力的",
+    "num": 1679
+  },
+  {
+    "word": "vocabulary",
+    "chinese": "词汇词表",
+    "num": 1680
+  },
+  {
+    "word": "voluntary",
+    "chinese": "自愿的",
+    "num": 1681
+  },
+  {
+    "word": "volunteer",
+    "chinese": "志愿者",
+    "num": 1682
+  },
+  {
+    "word": "walls",
+    "chinese": "墙壁墙体的复数",
+    "num": 1683
+  },
+  {
+    "word": "walk",
+    "chinese": "步行走",
+    "num": 1684
+  },
+  {
+    "word": "washing machine",
+    "chinese": "洗衣机洗涤机",
+    "num": 1685
+  },
+  {
+    "word": "waste material",
+    "chinese": "废料",
+    "num": 1686
+  },
+  {
+    "word": "water tank",
+    "chinese": "水箱水槽",
+    "num": 1687
+  },
+  {
+    "word": "wax",
+    "chinese": "蜡",
+    "num": 1688
+  },
+  {
+    "word": "weed wi",
+    "chinese": "草水草",
+    "num": 1689
+  },
+  {
+    "word": "week wi",
+    "chinese": "周星期",
+    "num": 1690
+  },
+  {
+    "word": "weekdays wi kde",
+    "chinese": "平日工作日",
+    "num": 1691
+  },
+  {
+    "word": "weekends wi",
+    "chinese": "在每周末",
+    "num": 1692
+  },
+  {
+    "word": "white board",
+    "chinese": "白板",
+    "num": 1693
+  },
+  {
+    "word": "weight weit",
+    "chinese": "力",
+    "num": 1694
+  },
+  {
+    "word": "weli kwipt adj",
+    "chinese": "设备精良的装备很好的",
+    "num": 1695
+  },
+  {
+    "word": "wel treind adj",
+    "chinese": "训练有素的",
+    "num": 1696
+  },
+  {
+    "word": "wild waild adj",
+    "chinese": "生的蛮的",
+    "num": 1697
+  },
+  {
+    "word": "wildlife wa",
+    "chinese": "生动植物",
+    "num": 1698
+  },
+  {
+    "word": "wind turbine",
+    "chinese": "风力涡轮机",
+    "num": 1699
+  },
+  {
+    "word": "whistle",
+    "chinese": "口哨汽笛",
+    "num": 1700
+  },
+  {
+    "word": "wood wud",
+    "chinese": "木材",
+    "num": 1701
+  },
+  {
+    "word": "working absence",
+    "chinese": "旷工",
+    "num": 1702
+  },
+  {
+    "word": "workload",
+    "chinese": "工作",
+    "num": 1703
+  },
+  {
+    "word": "wreck rek",
+    "chinese": "破坏失事",
+    "num": 1704
+  }
+]
